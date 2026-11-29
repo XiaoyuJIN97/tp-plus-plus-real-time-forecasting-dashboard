@@ -973,9 +973,9 @@ logged_at,run_date,zone,target,stage,message,context,status
 2026-11-28T03:42:45+00:00,2026-11-27,PT,wind_offshore,context_imputation,Recovered 3 missing context hour(s) using synthetic_tso_block.,"{'records': [{'timestamp_utc': '2026-11-27T14:00:00+00:00', 'method': 'synthetic_tso_block', 'imputed_actual_mw': 5.15}, {'timestamp_utc': '2026-11-27T15:00:00+00:00', 'method': 'synthetic_tso_block', 'imputed_actual_mw': 4.75}, {'timestamp_utc': '2026-11-27T16:00:00+00:00', 'method': 'synthetic_tso_block', 'imputed_actual_mw': 4.95}]}",recovered
 2026-11-28T03:42:45+00:00,2026-11-27,PT,wind_offshore,model:t0_gamma_online,No pre-cutoff snapshot covers the full future horizon,{},open
 2026-11-28T03:42:45+00:00,2026-11-27,PT,wind_offshore,model:timestral_online,No pre-cutoff snapshot covers the full future horizon,{},open
-2026-11-29T00:27:22+00:00,2026-11-28,DK1,solar,data_or_features,context has 585 missing actual hours; maximum automatic imputation is 48,{},open
-2026-11-29T00:28:40+00:00,2026-11-28,DK1,wind_onshore,data_or_features,context has 585 missing actual hours; maximum automatic imputation is 48,{},open
-2026-11-29T00:29:37+00:00,2026-11-28,DK1,wind_offshore,data_or_features,context has 585 missing actual hours; maximum automatic imputation is 48,{},open
-2026-11-29T00:31:15+00:00,2026-11-28,DK2,solar,data_or_features,context has 585 missing actual hours; maximum automatic imputation is 48,{},open
-2026-11-29T00:33:19+00:00,2026-11-28,DK2,wind_onshore,data_or_features,context has 585 missing actual hours; maximum automatic imputation is 48,{},open
-2026-11-29T00:34:55+00:00,2026-11-28,DK2,wind_offshore,data_or_features,context has 585 missing actual hours; maximum automatic imputation is 48,{},open
+2026-11-29T00:49:47+00:00,2026-11-28,DK1,solar,data_or_features,context has 585 missing actual hours; maximum automatic imputation is 48,{},open
+2026-11-29T00:51:04+00:00,2026-11-28,DK1,wind_onshore,data_or_features,context has 585 missing actual hours; maximum automatic imputation is 48,{},open
+2026-11-29T00:52:13+00:00,2026-11-28,DK1,wind_offshore,data_or_features,context has 585 missing actual hours; maximum automatic imputation is 48,{},open
+2026-11-29T00:53:16+00:00,2026-11-28,DK2,solar,data_or_features,context has 585 missing actual hours; maximum automatic imputation is 48,{},open
+2026-11-29T00:53:51+00:00,2026-11-28,DK2,wind_onshore,data_or_features,context has 585 missing actual hours; maximum automatic imputation is 48,{},open
+2026-11-29T00:54:36+00:00,2026-11-28,DK2,wind_offshore,data_or_features,context has 585 missing actual hours; maximum automatic imputation is 48,{},open
