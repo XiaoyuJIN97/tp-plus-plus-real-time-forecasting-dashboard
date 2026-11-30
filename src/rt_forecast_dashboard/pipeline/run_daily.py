@@ -67,6 +67,11 @@ def run_daily_forecast(run_date: date | None = None, model_keys: set[str] | None
                     target=target,
                     context_hours=context_hours,
                 )
+                recovery=getattr(entsoe,'context_recovery_audit',None)
+                if recovery and recovery['recovered_hours']:
+                    store.log_issue(run_date=run_date_str,zone=zone,target=target,
+                                    stage='published_generation_context_recovery',status='recovered',
+                                    message=json.dumps(recovery,sort_keys=True))
                 expected_context_end = pd.to_datetime(tso["timestamp"], utc=True).min() - pd.Timedelta(hours=1)
                 try:
                     actual_context, context_quality = repair_context(
@@ -190,6 +195,8 @@ def run_daily_forecast(run_date: date | None = None, model_keys: set[str] | None
                                     "actual_mw": pd.NA,
                                     "context_start": context_frame["timestamp"].min(),
                                     "context_end": context_frame["timestamp"].max(),
+                                    "generation_context_source": recovery["source"] if recovery and recovery["recovered_hours"] else "entsoe",
+                                    "generation_context_recovered_hours": recovery["recovered_hours"] if recovery else 0,
                                     "context_missing_hours": context_quality.missing_hours,
                                     "context_imputed_hours": context_quality.imputed_hours,
                                     "context_imputation_method": context_quality.methods,

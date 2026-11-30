@@ -1,0 +1,51 @@
+{
+  "source_url": "https://api.energidataservice.dk/dataset/ElectricityProdex5MinRealtime",
+  "source_type": "Energinet published realtime measurement/estimation, not ENTSO-E settlement",
+  "aggregation": "Hourly mean only with all 12 distinct finite five-minute measurements",
+  "existing_entsoe_actuals": "Preserved; fallback fills only missing context",
+  "validation": [
+    {
+      "zone": "DK1",
+      "target": "solar",
+      "context_hours": 2208,
+      "published_hours_added": 631,
+      "remaining_missing_hours": 2
+    },
+    {
+      "zone": "DK1",
+      "target": "wind_onshore",
+      "context_hours": 2208,
+      "published_hours_added": 631,
+      "remaining_missing_hours": 2
+    },
+    {
+      "zone": "DK1",
+      "target": "wind_offshore",
+      "context_hours": 2208,
+      "published_hours_added": 631,
+      "remaining_missing_hours": 2
+    },
+    {
+      "zone": "DK2",
+      "target": "solar",
+      "context_hours": 2208,
+      "published_hours_added": 631,
+      "remaining_missing_hours": 2
+    },
+    {
+      "zone": "DK2",
+      "target": "wind_onshore",
+      "context_hours": 2208,
+      "published_hours_added": 631,
+      "remaining_missing_hours": 2
+    },
+    {
+      "zone": "DK2",
+      "target": "wind_offshore",
+      "context_hours": 2208,
+      "published_hours_added": 631,
+      "remaining_missing_hours": 2
+    }
+  ],
+  "retrieved_at_utc": "2026-11-30T18:33:54+00:00"
+}
