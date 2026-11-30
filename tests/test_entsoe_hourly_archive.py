@@ -49,3 +49,27 @@ def test_hourly_parquet_archive_overrides_legacy_raw_rows(tmp_path) -> None:
         "2026-08-01T02:00:00Z",
     ]
     assert frame["actual_mw"].tolist() == [100.0, 202.0, 203.0]
+
+
+def test_complete_hourly_archive_does_not_fetch_legacy_snapshots(tmp_path,monkeypatch):
+    import pytest
+    from rt_forecast_dashboard.data.entsoe_realtime_archive import EntsoeRealtimeArchive
+    (tmp_path/'data/hourly').mkdir(parents=True)
+    a=EntsoeRealtimeArchive(tmp_path)
+    times=pd.date_range('2026-11-29T00:00Z',periods=3,freq='h')
+    hourly=pd.DataFrame({'timestamp':times,'value':[1.,2.,3.]})
+    monkeypatch.setattr(a,'_read_hourly_variable',lambda **kw:hourly)
+    monkeypatch.setattr(a,'_read_legacy_variable',lambda **kw:pytest.fail('Complete hourly data must not scan legacy snapshots'))
+    result=a.fetch_actuals(zone='BE',target='load',start=times[0],end=times[-1]+pd.Timedelta(hours=1))
+    assert result.actual_mw.tolist()==[1.,2.,3.]
+
+
+def test_incomplete_hourly_archive_still_recovers_from_legacy(tmp_path,monkeypatch):
+    from rt_forecast_dashboard.data.entsoe_realtime_archive import EntsoeRealtimeArchive
+    (tmp_path/'data/hourly').mkdir(parents=True)
+    a=EntsoeRealtimeArchive(tmp_path)
+    times=pd.date_range('2026-11-29T00:00Z',periods=3,freq='h')
+    monkeypatch.setattr(a,'_read_hourly_variable',lambda **kw:pd.DataFrame({'timestamp':times[[0,2]],'value':[1.,3.]}))
+    monkeypatch.setattr(a,'_read_legacy_variable',lambda **kw:pd.DataFrame({'timestamp':times,'value':[999.,2.,999.]}))
+    result=a.fetch_actuals(zone='BE',target='load',start=times[0],end=times[-1]+pd.Timedelta(hours=1))
+    assert result.actual_mw.tolist()==[1.,2.,3.]
