@@ -141,6 +141,12 @@ class EntsoeForecastClient:
         end = brussels_cutoff_timestamp(run_date)
         start = end - pd.Timedelta(hours=context_hours + 72)
         actual_archive = self.archive.fetch_actuals(zone=zone, target=target, start=start, end=end)
+        self.context_recovery_audit = None
+        if not self.demo_mode and zone in ['DK1','DK2'] and target in ['solar','wind_onshore','wind_offshore']:
+            from rt_forecast_dashboard.data.danish_generation_context import fill_missing_context
+            actual_archive, self.context_recovery_audit = fill_missing_context(
+                actual_archive,zone=zone,target=target,start=start,end=end,
+                cache_path=ForecastStore().data_dir/'context_recovery/dk_generation.parquet')
         forecast_archive = self.archive.fetch_forecast(zone=zone, target=target, start=start, end=end)
         if len(actual_archive) >= context_hours and len(forecast_archive) >= context_hours:
             frame = actual_archive.merge(forecast_archive, on="timestamp", how="outer").sort_values("timestamp")
