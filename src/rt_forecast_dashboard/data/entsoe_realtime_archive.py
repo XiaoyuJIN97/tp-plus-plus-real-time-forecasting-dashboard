@@ -66,6 +66,14 @@ class EntsoeRealtimeArchive:
         start = pd.Timestamp(start).tz_convert("UTC") if pd.Timestamp(start).tzinfo else pd.Timestamp(start, tz="UTC")
         end = pd.Timestamp(end).tz_convert("UTC") if pd.Timestamp(end).tzinfo else pd.Timestamp(end, tz="UTC")
         hourly = self._read_hourly_variable(zone=zone, variable=variable, start=start, end=end)
+        # Hourly already wins over legacy for every matching timestamp below.
+        # Avoid fetching dozens of historical snapshot blobs if it is complete.
+        expected = pd.date_range(start.ceil('h'), end, freq='h', inclusive='left')
+        if len(expected) and not hourly.empty:
+            valid = hourly.loc[pd.to_numeric(hourly.value, errors='coerce').notna(), 'timestamp']
+            if expected.isin(pd.DatetimeIndex(valid)).all():
+                return hourly
+
         legacy = self._read_legacy_variable(zone=zone, variable=variable, start=start, end=end)
         if hourly.empty:
             return legacy
