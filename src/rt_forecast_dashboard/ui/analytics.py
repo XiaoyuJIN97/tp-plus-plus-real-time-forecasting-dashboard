@@ -479,7 +479,7 @@ def latest_forecast_slice(forecasts: pd.DataFrame, target: str, countries: list[
     return frame[frame["run_date"] == latest_run].copy()
 
 
-def valid_online_forecasts(forecasts: pd.DataFrame) -> pd.DataFrame:
+def valid_online_forecasts(forecasts: pd.DataFrame, *, include_reconstructions: bool = False) -> pd.DataFrame:
     if forecasts.empty:
         return forecasts.copy()
     frame = forecasts.copy()
@@ -487,7 +487,10 @@ def valid_online_forecasts(forecasts: pd.DataFrame) -> pd.DataFrame:
     frame["run_date"] = frame["run_date"].astype(str)
     frame = frame[frame["run_date"].le(latest_complete_run_date().isoformat())].copy()
     if "source" in frame.columns:
-        frame = frame[frame["source"].isin({"online", "historical_mock_ensemble", "historical_mock_replay", "historical_mock_realized"})].copy()
+        allowed = {"online", "historical_mock_ensemble", "historical_mock_replay", "historical_mock_realized"}
+        if include_reconstructions:
+            allowed.add("retrospective_weather_reconstruction")
+        frame = frame[frame["source"].isin(allowed)].copy()
     frame["context_hours"] = pd.to_numeric(frame.get("context_hours", 0), errors="coerce").fillna(0).astype(int)
     if "context_end" in frame.columns:
         frame["context_end"] = pd.to_datetime(frame["context_end"], utc=True, errors="coerce")

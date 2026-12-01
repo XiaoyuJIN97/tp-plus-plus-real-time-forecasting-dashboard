@@ -92,6 +92,9 @@ def build_dashboard_forecasts(
     build_daily_leaderboard(store, recent)
     from rt_forecast_dashboard.pipeline.build_conformal_artifacts import build_conformal_artifacts
     build_conformal_artifacts(store, recent)
+    if (store.data_dir/'reconstruction'/'forecasts').exists():
+        from rt_forecast_dashboard.retrospective import build_reconstruction_artifacts
+        build_reconstruction_artifacts(store)
 
     metadata_path = path.with_name("forecasts_status.json")
     metadata_path.write_text(json.dumps(metadata, indent=2) + "\n", encoding="utf-8")

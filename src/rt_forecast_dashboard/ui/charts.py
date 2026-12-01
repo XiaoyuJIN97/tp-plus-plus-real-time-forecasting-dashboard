@@ -309,7 +309,7 @@ def scatter_diagnostics_chart(frame: pd.DataFrame, title: str) -> go.Figure:
 
 def conformal_forecast_chart(frame: pd.DataFrame, levels=(80, 95), title='Conformal prediction') -> go.Figure:
     """One model per figure, with nested bands and no bridging missing days."""
-    plot = _add_brussels_delivery_time(frame).sort_values('timestamp')
+    plot = _add_brussels_delivery_time(frame).sort_values('timestamp').reset_index(drop=True)
     fig = go.Figure()
     styles = {80: 'rgba(37,99,235,0.24)', 90: 'rgba(37,99,235,0.16)', 95: 'rgba(37,99,235,0.10)'}
     for level in sorted(levels, reverse=True):
@@ -329,12 +329,19 @@ def conformal_forecast_chart(frame: pd.DataFrame, levels=(80, 95), title='Confor
                                     showlegend=index == 0, customdata=part[[f'lower_{level}', f'upper_{level}']],
                                     hovertemplate=f'{level}% interval: '+ '%{customdata[0]:,.1f}–%{customdata[1]:,.1f} MW<extra></extra>',
                                     connectgaps=False))
-    segments = plot.timestamp.diff().gt(pd.Timedelta(hours=1.5)).cumsum()
+    reconstructed = plot.get('source', pd.Series('', index=plot.index)).eq('retrospective_weather_reconstruction')
+    segments = (plot.timestamp.diff().gt(pd.Timedelta(hours=1.5)) | reconstructed.ne(reconstructed.shift())).cumsum()
+    legends = set()
     for index, (_, part) in enumerate(plot.groupby(segments, sort=False)):
+        is_reconstruction = bool(reconstructed.loc[part.index].iloc[0])
+        label = 'Forecast (retrospective)' if is_reconstruction else 'Forecast'
+        show = label not in legends
+        legends.add(label)
         fig.add_trace(go.Scatter(x=part.delivery_time_brussels, y=part.forecast_mw, mode='lines',
-                                name='Forecast', legendgroup='forecast', showlegend=index == 0,
-                                line=dict(color='#2563eb', width=2), connectgaps=False,
-                                hovertemplate='%{y:,.1f} MW<extra>Forecast</extra>'))
+                                name=label, legendgroup=label, showlegend=show,
+                                line=dict(color='#d97706' if is_reconstruction else '#2563eb', width=2,
+                                          dash='dash' if is_reconstruction else 'solid'), connectgaps=False,
+                                hovertemplate='%{y:,.1f} MW<extra>'+label+'</extra>'))
         fig.add_trace(go.Scatter(x=part.delivery_time_brussels, y=part.actual_mw, mode='lines',
                                 name='Actual', legendgroup='actual', showlegend=index == 0,
                                 line=dict(color='#111827', width=1.7), connectgaps=False,
