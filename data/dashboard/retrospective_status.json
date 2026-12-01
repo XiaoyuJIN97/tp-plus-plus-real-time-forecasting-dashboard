@@ -1,0 +1,16 @@
+{
+  "source": "retrospective_weather_reconstruction",
+  "generated_at_utc": "2026-12-01T10:09:09.121025+00:00",
+  "rows": 15210,
+  "runs": [
+    "2026-11-25",
+    "2026-11-26",
+    "2026-11-27"
+  ],
+  "groups": 507,
+  "online_scores_included": false,
+  "original_forecasts_overwritten": false,
+  "weather": "Revised historical weather proxy; not original issue-time forecast weather",
+  "calibration": "Prior completed original history only; reconstructed errors excluded",
+  "input_limitations": "TSO and actuals use available archived revisions, not certified original vintages"
+}

@@ -1,0 +1,1460 @@
+{
+  "BE|load|2026-11-25T17:00:00+00:00|30": {
+    "policy": "retrospective_revised_weather_v1",
+    "archive_commit": "51e8a63155636865eea33f66a98e884346cbcfa2",
+    "retrieved_at_utc": "2026-12-01T09:40:27.311181+00:00",
+    "archive_path": "data/raw/BE/load/2026.csv",
+    "used_frame_sha256": "bcc8ae1c8ffaeab972f935d3983f6059e5c3ffa72a1d5a8553729d43a4fdb961",
+    "original_issue_weather": false,
+    "warning": "Revised merged historical weather proxy; TSO/actual revision vintages are not certified"
+  },
+  "BE|load|2026-08-22T17:00:00+00:00|2280": {
+    "policy": "retrospective_revised_weather_v1",
+    "archive_commit": "51e8a63155636865eea33f66a98e884346cbcfa2",
+    "retrieved_at_utc": "2026-12-01T09:40:27.311181+00:00",
+    "archive_path": "data/raw/BE/load/2026.csv",
+    "used_frame_sha256": "36e1c0bfe874c91427ea5897029586440592cc56f12f1b81604dd6c108289b78",
+    "original_issue_weather": false,
+    "warning": "Revised merged historical weather proxy; TSO/actual revision vintages are not certified"
+  },
+  "BE|solar|2026-11-25T17:00:00+00:00|30": {
+    "policy": "retrospective_revised_weather_v1",
+    "archive_commit": "51e8a63155636865eea33f66a98e884346cbcfa2",
+    "retrieved_at_utc": "2026-12-01T09:40:27.311181+00:00",
+    "archive_path": "data/raw/BE/solar/2026.csv",
+    "used_frame_sha256": "422be9ce860059b2deadfb974e79ef84203b98f89c89cad2550ad6d7526088d4",
+    "original_issue_weather": false,
+    "warning": "Revised merged historical weather proxy; TSO/actual revision vintages are not certified"
+  },
+  "BE|solar|2026-08-22T17:00:00+00:00|2280": {
+    "policy": "retrospective_revised_weather_v1",
+    "archive_commit": "51e8a63155636865eea33f66a98e884346cbcfa2",
+    "retrieved_at_utc": "2026-12-01T09:40:27.311181+00:00",
+    "archive_path": "data/raw/BE/solar/2026.csv",
+    "used_frame_sha256": "4b47af73b314915e47ca1ee4a8e5096eae98d5e45c693beb536a6b10376f3f30",
+    "original_issue_weather": false,
+    "warning": "Revised merged historical weather proxy; TSO/actual revision vintages are not certified"
+  },
+  "BE|wind_onshore|2026-11-25T17:00:00+00:00|30": {
+    "policy": "retrospective_revised_weather_v1",
+    "archive_commit": "51e8a63155636865eea33f66a98e884346cbcfa2",
+    "retrieved_at_utc": "2026-12-01T09:40:27.311181+00:00",
+    "archive_path": "data/raw/BE/onshore/2026.csv",
+    "used_frame_sha256": "6c4106b650ba01104a23e053e69198cddf7a4057ffb79945e4b404be5d44a3a4",
+    "original_issue_weather": false,
+    "warning": "Revised merged historical weather proxy; TSO/actual revision vintages are not certified"
+  },
+  "BE|wind_onshore|2026-08-22T17:00:00+00:00|2280": {
+    "policy": "retrospective_revised_weather_v1",
+    "archive_commit": "51e8a63155636865eea33f66a98e884346cbcfa2",
+    "retrieved_at_utc": "2026-12-01T09:40:27.311181+00:00",
+    "archive_path": "data/raw/BE/onshore/2026.csv",
+    "used_frame_sha256": "0b6d3f3fcc5dd06427314e0ad3ba14ca7ef0ed1cca401307367fbc13534acd87",
+    "original_issue_weather": false,
+    "warning": "Revised merged historical weather proxy; TSO/actual revision vintages are not certified"
+  },
+  "BE|wind_offshore|2026-11-25T17:00:00+00:00|30": {
+    "policy": "retrospective_revised_weather_v1",
+    "archive_commit": "51e8a63155636865eea33f66a98e884346cbcfa2",
+    "retrieved_at_utc": "2026-12-01T09:40:27.311181+00:00",
+    "archive_path": "data/raw/BE/offshore/2026.csv",
+    "used_frame_sha256": "8aef273352ad72e88a4593115769a140848e0966dfdfebeb0c5ce86e26bd199d",
+    "original_issue_weather": false,
+    "warning": "Revised merged historical weather proxy; TSO/actual revision vintages are not certified"
+  },
+  "BE|wind_offshore|2026-08-22T17:00:00+00:00|2280": {
+    "policy": "retrospective_revised_weather_v1",
+    "archive_commit": "51e8a63155636865eea33f66a98e884346cbcfa2",
+    "retrieved_at_utc": "2026-12-01T09:40:27.311181+00:00",
+    "archive_path": "data/raw/BE/offshore/2026.csv",
+    "used_frame_sha256": "0d00d6169bd25fa8d945e5eed097488f2b4c955ce59bf67960c81d1121a7c538",
+    "original_issue_weather": false,
+    "warning": "Revised merged historical weather proxy; TSO/actual revision vintages are not certified"
+  },
+  "FR|load|2026-11-25T17:00:00+00:00|30": {
+    "policy": "retrospective_revised_weather_v1",
+    "archive_commit": "51e8a63155636865eea33f66a98e884346cbcfa2",
+    "retrieved_at_utc": "2026-12-01T09:40:27.311181+00:00",
+    "archive_path": "data/raw/FR/load/2026.csv",
+    "used_frame_sha256": "df6d2c02a37c876047b9d58acafa7de117e983c2a7cc76cfd5afef96abbd0b7a",
+    "original_issue_weather": false,
+    "warning": "Revised merged historical weather proxy; TSO/actual revision vintages are not certified"
+  },
+  "FR|load|2026-08-22T17:00:00+00:00|2280": {
+    "policy": "retrospective_revised_weather_v1",
+    "archive_commit": "51e8a63155636865eea33f66a98e884346cbcfa2",
+    "retrieved_at_utc": "2026-12-01T09:40:27.311181+00:00",
+    "archive_path": "data/raw/FR/load/2026.csv",
+    "used_frame_sha256": "628c25b4d5249fd0ae6fcbab620e4339feed7d7ed1f93af5bf6663a6820b48cb",
+    "original_issue_weather": false,
+    "warning": "Revised merged historical weather proxy; TSO/actual revision vintages are not certified"
+  },
+  "FR|solar|2026-11-25T17:00:00+00:00|30": {
+    "policy": "retrospective_revised_weather_v1",
+    "archive_commit": "51e8a63155636865eea33f66a98e884346cbcfa2",
+    "retrieved_at_utc": "2026-12-01T09:40:27.311181+00:00",
+    "archive_path": "data/raw/FR/solar/2026.csv",
+    "used_frame_sha256": "22fb3179618bb9e069f041d91e53afc94b8677823b5fe808ca40684c3f91b6a5",
+    "original_issue_weather": false,
+    "warning": "Revised merged historical weather proxy; TSO/actual revision vintages are not certified"
+  },
+  "FR|solar|2026-08-22T17:00:00+00:00|2280": {
+    "policy": "retrospective_revised_weather_v1",
+    "archive_commit": "51e8a63155636865eea33f66a98e884346cbcfa2",
+    "retrieved_at_utc": "2026-12-01T09:40:27.311181+00:00",
+    "archive_path": "data/raw/FR/solar/2026.csv",
+    "used_frame_sha256": "895df5e810624186df790684ca7d7bc76af1be4864ae6ce8de95f6f61b319321",
+    "original_issue_weather": false,
+    "warning": "Revised merged historical weather proxy; TSO/actual revision vintages are not certified"
+  },
+  "FR|wind_onshore|2026-11-25T17:00:00+00:00|30": {
+    "policy": "retrospective_revised_weather_v1",
+    "archive_commit": "51e8a63155636865eea33f66a98e884346cbcfa2",
+    "retrieved_at_utc": "2026-12-01T09:40:27.311181+00:00",
+    "archive_path": "data/raw/FR/onshore/2026.csv",
+    "used_frame_sha256": "bc8a9426d27a05cca330a3758bf5e99b8c3f7dd95257a27c869021dcf684a83c",
+    "original_issue_weather": false,
+    "warning": "Revised merged historical weather proxy; TSO/actual revision vintages are not certified"
+  },
+  "FR|wind_onshore|2026-08-22T17:00:00+00:00|2280": {
+    "policy": "retrospective_revised_weather_v1",
+    "archive_commit": "51e8a63155636865eea33f66a98e884346cbcfa2",
+    "retrieved_at_utc": "2026-12-01T09:40:27.311181+00:00",
+    "archive_path": "data/raw/FR/onshore/2026.csv",
+    "used_frame_sha256": "8774162c719364d96f04740e759968ec674b228c1f853493ec0a2ec5d15ecea7",
+    "original_issue_weather": false,
+    "warning": "Revised merged historical weather proxy; TSO/actual revision vintages are not certified"
+  },
+  "FR|wind_offshore|2026-11-25T17:00:00+00:00|30": {
+    "policy": "retrospective_revised_weather_v1",
+    "archive_commit": "51e8a63155636865eea33f66a98e884346cbcfa2",
+    "retrieved_at_utc": "2026-12-01T09:40:27.311181+00:00",
+    "archive_path": "data/raw/FR/offshore/2026.csv",
+    "used_frame_sha256": "f3f990d78c7b4a6ccf53e22deadde53117e5bae40a373f816981366804a8fc8c",
+    "original_issue_weather": false,
+    "warning": "Revised merged historical weather proxy; TSO/actual revision vintages are not certified"
+  },
+  "FR|wind_offshore|2026-08-22T17:00:00+00:00|2280": {
+    "policy": "retrospective_revised_weather_v1",
+    "archive_commit": "51e8a63155636865eea33f66a98e884346cbcfa2",
+    "retrieved_at_utc": "2026-12-01T09:40:27.311181+00:00",
+    "archive_path": "data/raw/FR/offshore/2026.csv",
+    "used_frame_sha256": "4a15ad7021d01ef6ef7380d32ec345888c183f8dc0d0f5739e8b2bf7b5674762",
+    "original_issue_weather": false,
+    "warning": "Revised merged historical weather proxy; TSO/actual revision vintages are not certified"
+  },
+  "DE|load|2026-11-25T17:00:00+00:00|30": {
+    "policy": "retrospective_revised_weather_v1",
+    "archive_commit": "51e8a63155636865eea33f66a98e884346cbcfa2",
+    "retrieved_at_utc": "2026-12-01T09:40:27.311181+00:00",
+    "archive_path": "data/raw/DE/load/2026.csv",
+    "used_frame_sha256": "6b9656937474b8fff8b15c9adba8b0e3e81f092f6bc046f145f73ddf26b4a1af",
+    "original_issue_weather": false,
+    "warning": "Revised merged historical weather proxy; TSO/actual revision vintages are not certified"
+  },
+  "DE|load|2026-08-22T17:00:00+00:00|2280": {
+    "policy": "retrospective_revised_weather_v1",
+    "archive_commit": "51e8a63155636865eea33f66a98e884346cbcfa2",
+    "retrieved_at_utc": "2026-12-01T09:40:27.311181+00:00",
+    "archive_path": "data/raw/DE/load/2026.csv",
+    "used_frame_sha256": "38293e01961eb15096c7bfd66d7ce9ce4f84898ff8c5c43befc982f18eacdf98",
+    "original_issue_weather": false,
+    "warning": "Revised merged historical weather proxy; TSO/actual revision vintages are not certified"
+  },
+  "DE|solar|2026-11-25T17:00:00+00:00|30": {
+    "policy": "retrospective_revised_weather_v1",
+    "archive_commit": "51e8a63155636865eea33f66a98e884346cbcfa2",
+    "retrieved_at_utc": "2026-12-01T09:40:27.311181+00:00",
+    "archive_path": "data/raw/DE/solar/2026.csv",
+    "used_frame_sha256": "3d49ad1c74f8302071592e40f004b977c4a3f87eb71f772a147cbcc1b441ad8c",
+    "original_issue_weather": false,
+    "warning": "Revised merged historical weather proxy; TSO/actual revision vintages are not certified"
+  },
+  "DE|solar|2026-08-22T17:00:00+00:00|2280": {
+    "policy": "retrospective_revised_weather_v1",
+    "archive_commit": "51e8a63155636865eea33f66a98e884346cbcfa2",
+    "retrieved_at_utc": "2026-12-01T09:40:27.311181+00:00",
+    "archive_path": "data/raw/DE/solar/2026.csv",
+    "used_frame_sha256": "48341d794fa8d9b28b2015f2c59413a44f5282b99a984cc703159163e2c1e3e7",
+    "original_issue_weather": false,
+    "warning": "Revised merged historical weather proxy; TSO/actual revision vintages are not certified"
+  },
+  "DE|wind_onshore|2026-11-25T17:00:00+00:00|30": {
+    "policy": "retrospective_revised_weather_v1",
+    "archive_commit": "51e8a63155636865eea33f66a98e884346cbcfa2",
+    "retrieved_at_utc": "2026-12-01T09:40:27.311181+00:00",
+    "archive_path": "data/raw/DE/onshore/2026.csv",
+    "used_frame_sha256": "77cf2b5acf1feba4b798e5076611b513a5eff0b269ddf6a482709fd463a2ffa3",
+    "original_issue_weather": false,
+    "warning": "Revised merged historical weather proxy; TSO/actual revision vintages are not certified"
+  },
+  "DE|wind_onshore|2026-08-22T17:00:00+00:00|2280": {
+    "policy": "retrospective_revised_weather_v1",
+    "archive_commit": "51e8a63155636865eea33f66a98e884346cbcfa2",
+    "retrieved_at_utc": "2026-12-01T09:40:27.311181+00:00",
+    "archive_path": "data/raw/DE/onshore/2026.csv",
+    "used_frame_sha256": "c59bf57659cbd32f85fadaf9e71d899bc8ddfb10193ed1950e26448e156e9ece",
+    "original_issue_weather": false,
+    "warning": "Revised merged historical weather proxy; TSO/actual revision vintages are not certified"
+  },
+  "DE|wind_offshore|2026-11-25T17:00:00+00:00|30": {
+    "policy": "retrospective_revised_weather_v1",
+    "archive_commit": "51e8a63155636865eea33f66a98e884346cbcfa2",
+    "retrieved_at_utc": "2026-12-01T09:40:27.311181+00:00",
+    "archive_path": "data/raw/DE/offshore/2026.csv",
+    "used_frame_sha256": "e741b82b7c0eb8cef0d0b4802e2a3bc28f78543f6719b19bf050c1a971a435d8",
+    "original_issue_weather": false,
+    "warning": "Revised merged historical weather proxy; TSO/actual revision vintages are not certified"
+  },
+  "DE|wind_offshore|2026-08-22T17:00:00+00:00|2280": {
+    "policy": "retrospective_revised_weather_v1",
+    "archive_commit": "51e8a63155636865eea33f66a98e884346cbcfa2",
+    "retrieved_at_utc": "2026-12-01T09:40:27.311181+00:00",
+    "archive_path": "data/raw/DE/offshore/2026.csv",
+    "used_frame_sha256": "a87400c7119257324264366afb5eb4d9bc498e7490c4d0ee1e6be3ff2f65109e",
+    "original_issue_weather": false,
+    "warning": "Revised merged historical weather proxy; TSO/actual revision vintages are not certified"
+  },
+  "DK1|load|2026-11-25T17:00:00+00:00|30": {
+    "policy": "retrospective_revised_weather_v1",
+    "archive_commit": "51e8a63155636865eea33f66a98e884346cbcfa2",
+    "retrieved_at_utc": "2026-12-01T09:40:27.311181+00:00",
+    "archive_path": "data/raw/DK1/load/2026.csv",
+    "used_frame_sha256": "849c59172ca688d47c1c0867893d3279e2cc915c8546d06140e54f06450c934b",
+    "original_issue_weather": false,
+    "warning": "Revised merged historical weather proxy; TSO/actual revision vintages are not certified"
+  },
+  "DK1|load|2026-08-22T17:00:00+00:00|2280": {
+    "policy": "retrospective_revised_weather_v1",
+    "archive_commit": "51e8a63155636865eea33f66a98e884346cbcfa2",
+    "retrieved_at_utc": "2026-12-01T09:40:27.311181+00:00",
+    "archive_path": "data/raw/DK1/load/2026.csv",
+    "used_frame_sha256": "c47e4e1a1ea27b32367349daf36b20f96aab3fece72cd4c0474039a3bbc0cf20",
+    "original_issue_weather": false,
+    "warning": "Revised merged historical weather proxy; TSO/actual revision vintages are not certified"
+  },
+  "DK1|solar|2026-11-25T17:00:00+00:00|30": {
+    "policy": "retrospective_revised_weather_v1",
+    "archive_commit": "51e8a63155636865eea33f66a98e884346cbcfa2",
+    "retrieved_at_utc": "2026-12-01T09:40:27.311181+00:00",
+    "archive_path": "data/raw/DK1/solar/2026.csv",
+    "used_frame_sha256": "94b3d15c71c15162ea2f02972d9067ef1a3b28d0ddc360f73e1aa527a779b94f",
+    "original_issue_weather": false,
+    "warning": "Revised merged historical weather proxy; TSO/actual revision vintages are not certified"
+  },
+  "DK1|solar|2026-08-22T17:00:00+00:00|2280": {
+    "policy": "retrospective_revised_weather_v1",
+    "archive_commit": "51e8a63155636865eea33f66a98e884346cbcfa2",
+    "retrieved_at_utc": "2026-12-01T09:40:27.311181+00:00",
+    "archive_path": "data/raw/DK1/solar/2026.csv",
+    "used_frame_sha256": "8038da956595f9dd098c5933593f389e5652fd5975f78d5d57cc985e7ffe98d7",
+    "original_issue_weather": false,
+    "warning": "Revised merged historical weather proxy; TSO/actual revision vintages are not certified"
+  },
+  "DK1|wind_onshore|2026-11-25T17:00:00+00:00|30": {
+    "policy": "retrospective_revised_weather_v1",
+    "archive_commit": "51e8a63155636865eea33f66a98e884346cbcfa2",
+    "retrieved_at_utc": "2026-12-01T09:40:27.311181+00:00",
+    "archive_path": "data/raw/DK1/onshore/2026.csv",
+    "used_frame_sha256": "bfbec39ad12fa27bc29e560f37bdb474c868dbb8a9a601a61a142bc2b121b45e",
+    "original_issue_weather": false,
+    "warning": "Revised merged historical weather proxy; TSO/actual revision vintages are not certified"
+  },
+  "DK1|wind_onshore|2026-08-22T17:00:00+00:00|2280": {
+    "policy": "retrospective_revised_weather_v1",
+    "archive_commit": "51e8a63155636865eea33f66a98e884346cbcfa2",
+    "retrieved_at_utc": "2026-12-01T09:40:27.311181+00:00",
+    "archive_path": "data/raw/DK1/onshore/2026.csv",
+    "used_frame_sha256": "891d37a5fe8b039c2bfeec799abe41fbaf4ca4d44aa40d492921fb50b9c420db",
+    "original_issue_weather": false,
+    "warning": "Revised merged historical weather proxy; TSO/actual revision vintages are not certified"
+  },
+  "DK1|wind_offshore|2026-11-25T17:00:00+00:00|30": {
+    "policy": "retrospective_revised_weather_v1",
+    "archive_commit": "51e8a63155636865eea33f66a98e884346cbcfa2",
+    "retrieved_at_utc": "2026-12-01T09:40:27.311181+00:00",
+    "archive_path": "data/raw/DK1/offshore/2026.csv",
+    "used_frame_sha256": "213a0b21e9bf9525803a2800ebab1580b3ec986de55fdaafb446d3c7b27326df",
+    "original_issue_weather": false,
+    "warning": "Revised merged historical weather proxy; TSO/actual revision vintages are not certified"
+  },
+  "DK1|wind_offshore|2026-08-22T17:00:00+00:00|2280": {
+    "policy": "retrospective_revised_weather_v1",
+    "archive_commit": "51e8a63155636865eea33f66a98e884346cbcfa2",
+    "retrieved_at_utc": "2026-12-01T09:40:27.311181+00:00",
+    "archive_path": "data/raw/DK1/offshore/2026.csv",
+    "used_frame_sha256": "af019fcd7bfa1c2ce4dc91195e9aa5242a65c53ab20a07ac74661356ab8dba1a",
+    "original_issue_weather": false,
+    "warning": "Revised merged historical weather proxy; TSO/actual revision vintages are not certified"
+  },
+  "DK2|load|2026-11-25T17:00:00+00:00|30": {
+    "policy": "retrospective_revised_weather_v1",
+    "archive_commit": "51e8a63155636865eea33f66a98e884346cbcfa2",
+    "retrieved_at_utc": "2026-12-01T09:40:27.311181+00:00",
+    "archive_path": "data/raw/DK2/load/2026.csv",
+    "used_frame_sha256": "60771132abcfed5f5f9a7880fecaa55c2b264e3e6e5f6c2e4dc8d2cfd8c7ec79",
+    "original_issue_weather": false,
+    "warning": "Revised merged historical weather proxy; TSO/actual revision vintages are not certified"
+  },
+  "DK2|load|2026-08-22T17:00:00+00:00|2280": {
+    "policy": "retrospective_revised_weather_v1",
+    "archive_commit": "51e8a63155636865eea33f66a98e884346cbcfa2",
+    "retrieved_at_utc": "2026-12-01T09:40:27.311181+00:00",
+    "archive_path": "data/raw/DK2/load/2026.csv",
+    "used_frame_sha256": "27733804c5faa2a9bc95d14d03016d10afe52f8ac4fcc0d6ee2e410d3dbb8148",
+    "original_issue_weather": false,
+    "warning": "Revised merged historical weather proxy; TSO/actual revision vintages are not certified"
+  },
+  "DK2|solar|2026-11-25T17:00:00+00:00|30": {
+    "policy": "retrospective_revised_weather_v1",
+    "archive_commit": "51e8a63155636865eea33f66a98e884346cbcfa2",
+    "retrieved_at_utc": "2026-12-01T09:40:27.311181+00:00",
+    "archive_path": "data/raw/DK2/solar/2026.csv",
+    "used_frame_sha256": "81eb5dce49d4d577666aff7530afbbca5f1e1df6e0c2892140692b1b6ac45c4c",
+    "original_issue_weather": false,
+    "warning": "Revised merged historical weather proxy; TSO/actual revision vintages are not certified"
+  },
+  "DK2|solar|2026-08-22T17:00:00+00:00|2280": {
+    "policy": "retrospective_revised_weather_v1",
+    "archive_commit": "51e8a63155636865eea33f66a98e884346cbcfa2",
+    "retrieved_at_utc": "2026-12-01T09:40:27.311181+00:00",
+    "archive_path": "data/raw/DK2/solar/2026.csv",
+    "used_frame_sha256": "f37a68b26b5707cf5b63eda0fcddb69c61a53f5f13f787140fd8d34f1e482187",
+    "original_issue_weather": false,
+    "warning": "Revised merged historical weather proxy; TSO/actual revision vintages are not certified"
+  },
+  "DK2|wind_onshore|2026-11-25T17:00:00+00:00|30": {
+    "policy": "retrospective_revised_weather_v1",
+    "archive_commit": "51e8a63155636865eea33f66a98e884346cbcfa2",
+    "retrieved_at_utc": "2026-12-01T09:40:27.311181+00:00",
+    "archive_path": "data/raw/DK2/onshore/2026.csv",
+    "used_frame_sha256": "bf7694b556cbc0a3b15e29aef5005a7c523b8f4647fe0072e0001474f053d046",
+    "original_issue_weather": false,
+    "warning": "Revised merged historical weather proxy; TSO/actual revision vintages are not certified"
+  },
+  "DK2|wind_onshore|2026-08-22T17:00:00+00:00|2280": {
+    "policy": "retrospective_revised_weather_v1",
+    "archive_commit": "51e8a63155636865eea33f66a98e884346cbcfa2",
+    "retrieved_at_utc": "2026-12-01T09:40:27.311181+00:00",
+    "archive_path": "data/raw/DK2/onshore/2026.csv",
+    "used_frame_sha256": "3a3729e6f74dad1b7c7b234cbe0c7475ba7a54341d83171cab5a2aa0979dc478",
+    "original_issue_weather": false,
+    "warning": "Revised merged historical weather proxy; TSO/actual revision vintages are not certified"
+  },
+  "DK2|wind_offshore|2026-11-25T17:00:00+00:00|30": {
+    "policy": "retrospective_revised_weather_v1",
+    "archive_commit": "51e8a63155636865eea33f66a98e884346cbcfa2",
+    "retrieved_at_utc": "2026-12-01T09:40:27.311181+00:00",
+    "archive_path": "data/raw/DK2/offshore/2026.csv",
+    "used_frame_sha256": "424cb729250133a1f67d97c9ab53c31f5764a97267df5c24fd155b3ba79e8baf",
+    "original_issue_weather": false,
+    "warning": "Revised merged historical weather proxy; TSO/actual revision vintages are not certified"
+  },
+  "DK2|wind_offshore|2026-08-22T17:00:00+00:00|2280": {
+    "policy": "retrospective_revised_weather_v1",
+    "archive_commit": "51e8a63155636865eea33f66a98e884346cbcfa2",
+    "retrieved_at_utc": "2026-12-01T09:40:27.311181+00:00",
+    "archive_path": "data/raw/DK2/offshore/2026.csv",
+    "used_frame_sha256": "323ebfde2da733b58b91f70d5816b7d47ef6cf6428a628ee1d5d60aab60a2864",
+    "original_issue_weather": false,
+    "warning": "Revised merged historical weather proxy; TSO/actual revision vintages are not certified"
+  },
+  "ES|load|2026-11-25T17:00:00+00:00|30": {
+    "policy": "retrospective_revised_weather_v1",
+    "archive_commit": "51e8a63155636865eea33f66a98e884346cbcfa2",
+    "retrieved_at_utc": "2026-12-01T09:40:27.311181+00:00",
+    "archive_path": "data/raw/ES/load/2026.csv",
+    "used_frame_sha256": "660d625cb039cff3169f89b6d819bf67fb3c556441f14154aabd5fbbae8cbe8c",
+    "original_issue_weather": false,
+    "warning": "Revised merged historical weather proxy; TSO/actual revision vintages are not certified"
+  },
+  "ES|load|2026-08-22T17:00:00+00:00|2280": {
+    "policy": "retrospective_revised_weather_v1",
+    "archive_commit": "51e8a63155636865eea33f66a98e884346cbcfa2",
+    "retrieved_at_utc": "2026-12-01T09:40:27.311181+00:00",
+    "archive_path": "data/raw/ES/load/2026.csv",
+    "used_frame_sha256": "a25593f59c71612cc15038d646b8a0ba82b20f3f411e52acdb9341d311a8cf67",
+    "original_issue_weather": false,
+    "warning": "Revised merged historical weather proxy; TSO/actual revision vintages are not certified"
+  },
+  "ES|solar|2026-11-25T17:00:00+00:00|30": {
+    "policy": "retrospective_revised_weather_v1",
+    "archive_commit": "51e8a63155636865eea33f66a98e884346cbcfa2",
+    "retrieved_at_utc": "2026-12-01T09:40:27.311181+00:00",
+    "archive_path": "data/raw/ES/solar/2026.csv",
+    "used_frame_sha256": "43bf2c25b628d8ec005dcabe35c59851f14d036af141a591e1eb08fe95cedc4a",
+    "original_issue_weather": false,
+    "warning": "Revised merged historical weather proxy; TSO/actual revision vintages are not certified"
+  },
+  "ES|solar|2026-08-22T17:00:00+00:00|2280": {
+    "policy": "retrospective_revised_weather_v1",
+    "archive_commit": "51e8a63155636865eea33f66a98e884346cbcfa2",
+    "retrieved_at_utc": "2026-12-01T09:40:27.311181+00:00",
+    "archive_path": "data/raw/ES/solar/2026.csv",
+    "used_frame_sha256": "e6601754a1c7580ce0cbdc13efe8ba194a3ad14d4ad0a2fbaebae674294e42b3",
+    "original_issue_weather": false,
+    "warning": "Revised merged historical weather proxy; TSO/actual revision vintages are not certified"
+  },
+  "ES|wind_onshore|2026-11-25T17:00:00+00:00|30": {
+    "policy": "retrospective_revised_weather_v1",
+    "archive_commit": "51e8a63155636865eea33f66a98e884346cbcfa2",
+    "retrieved_at_utc": "2026-12-01T09:40:27.311181+00:00",
+    "archive_path": "data/raw/ES/onshore/2026.csv",
+    "used_frame_sha256": "661e833cd95cf912832965af3f7231b82c777434fc5c2e58ecafdfc1ac0a8f73",
+    "original_issue_weather": false,
+    "warning": "Revised merged historical weather proxy; TSO/actual revision vintages are not certified"
+  },
+  "ES|wind_onshore|2026-08-22T17:00:00+00:00|2280": {
+    "policy": "retrospective_revised_weather_v1",
+    "archive_commit": "51e8a63155636865eea33f66a98e884346cbcfa2",
+    "retrieved_at_utc": "2026-12-01T09:40:27.311181+00:00",
+    "archive_path": "data/raw/ES/onshore/2026.csv",
+    "used_frame_sha256": "51c16898946ede525d4cddbcb4f46b22535c141829744ddf1dbbc6761a7e3afe",
+    "original_issue_weather": false,
+    "warning": "Revised merged historical weather proxy; TSO/actual revision vintages are not certified"
+  },
+  "PT|load|2026-11-25T17:00:00+00:00|30": {
+    "policy": "retrospective_revised_weather_v1",
+    "archive_commit": "51e8a63155636865eea33f66a98e884346cbcfa2",
+    "retrieved_at_utc": "2026-12-01T09:40:27.311181+00:00",
+    "archive_path": "data/raw/PT/load/2026.csv",
+    "used_frame_sha256": "a747c2d2871f02cea9a2d4c928364b68c0f6e3b825f4e9a698314f7b6dcb6412",
+    "original_issue_weather": false,
+    "warning": "Revised merged historical weather proxy; TSO/actual revision vintages are not certified"
+  },
+  "PT|load|2026-08-22T17:00:00+00:00|2280": {
+    "policy": "retrospective_revised_weather_v1",
+    "archive_commit": "51e8a63155636865eea33f66a98e884346cbcfa2",
+    "retrieved_at_utc": "2026-12-01T09:40:27.311181+00:00",
+    "archive_path": "data/raw/PT/load/2026.csv",
+    "used_frame_sha256": "8bc44853b521edffe11762c30069f28730407530c509a489e5c1472ffaf0f748",
+    "original_issue_weather": false,
+    "warning": "Revised merged historical weather proxy; TSO/actual revision vintages are not certified"
+  },
+  "PT|solar|2026-11-25T17:00:00+00:00|30": {
+    "policy": "retrospective_revised_weather_v1",
+    "archive_commit": "51e8a63155636865eea33f66a98e884346cbcfa2",
+    "retrieved_at_utc": "2026-12-01T09:40:27.311181+00:00",
+    "archive_path": "data/raw/PT/solar/2026.csv",
+    "used_frame_sha256": "493cd94a95c437c32bfbd9ae99b8aa95cbf66fd8642de0923beed47290092aec",
+    "original_issue_weather": false,
+    "warning": "Revised merged historical weather proxy; TSO/actual revision vintages are not certified"
+  },
+  "PT|solar|2026-08-22T17:00:00+00:00|2280": {
+    "policy": "retrospective_revised_weather_v1",
+    "archive_commit": "51e8a63155636865eea33f66a98e884346cbcfa2",
+    "retrieved_at_utc": "2026-12-01T09:40:27.311181+00:00",
+    "archive_path": "data/raw/PT/solar/2026.csv",
+    "used_frame_sha256": "a21f2cb15f03212beaa04a2e08fb5e4b7e6500fe704d2ff44f3453b9b121e070",
+    "original_issue_weather": false,
+    "warning": "Revised merged historical weather proxy; TSO/actual revision vintages are not certified"
+  },
+  "PT|wind_onshore|2026-11-25T17:00:00+00:00|30": {
+    "policy": "retrospective_revised_weather_v1",
+    "archive_commit": "51e8a63155636865eea33f66a98e884346cbcfa2",
+    "retrieved_at_utc": "2026-12-01T09:40:27.311181+00:00",
+    "archive_path": "data/raw/PT/onshore/2026.csv",
+    "used_frame_sha256": "f2750e22ed3a6b3dbb8d4b53e5fd329953b2bfd91de8ff3861f3845255a7d1e6",
+    "original_issue_weather": false,
+    "warning": "Revised merged historical weather proxy; TSO/actual revision vintages are not certified"
+  },
+  "PT|wind_onshore|2026-08-22T17:00:00+00:00|2280": {
+    "policy": "retrospective_revised_weather_v1",
+    "archive_commit": "51e8a63155636865eea33f66a98e884346cbcfa2",
+    "retrieved_at_utc": "2026-12-01T09:40:27.311181+00:00",
+    "archive_path": "data/raw/PT/onshore/2026.csv",
+    "used_frame_sha256": "bc706ec47d9038b07e11ebe3aa8a70a6682c0db0611bbce44980c52f76b062fb",
+    "original_issue_weather": false,
+    "warning": "Revised merged historical weather proxy; TSO/actual revision vintages are not certified"
+  },
+  "PT|wind_offshore|2026-11-25T17:00:00+00:00|30": {
+    "policy": "retrospective_revised_weather_v1",
+    "archive_commit": "51e8a63155636865eea33f66a98e884346cbcfa2",
+    "retrieved_at_utc": "2026-12-01T09:40:27.311181+00:00",
+    "archive_path": "data/raw/PT/offshore/2026.csv",
+    "used_frame_sha256": "2302d989a537793b7a5d487dda1b5bcdd95d53b4f8df3b12338512f2f088d31b",
+    "original_issue_weather": false,
+    "warning": "Revised merged historical weather proxy; TSO/actual revision vintages are not certified"
+  },
+  "PT|wind_offshore|2026-08-22T17:00:00+00:00|2280": {
+    "policy": "retrospective_revised_weather_v1",
+    "archive_commit": "51e8a63155636865eea33f66a98e884346cbcfa2",
+    "retrieved_at_utc": "2026-12-01T09:40:27.311181+00:00",
+    "archive_path": "data/raw/PT/offshore/2026.csv",
+    "used_frame_sha256": "af7a0cc7351c60788406a87a747d560ba9ec0b0e30be3b65a32f103aeb5c0a9a",
+    "original_issue_weather": false,
+    "warning": "Revised merged historical weather proxy; TSO/actual revision vintages are not certified"
+  },
+  "BE|load|2026-11-26T17:00:00+00:00|30": {
+    "policy": "retrospective_revised_weather_v1",
+    "archive_commit": "51e8a63155636865eea33f66a98e884346cbcfa2",
+    "retrieved_at_utc": "2026-12-01T09:40:27.311181+00:00",
+    "archive_path": "data/raw/BE/load/2026.csv",
+    "used_frame_sha256": "4c7dc1e28b40dfca5ca0af5166942dbb9f80189aaa375d988fa08b5cc0fcc4f3",
+    "original_issue_weather": false,
+    "warning": "Revised merged historical weather proxy; TSO/actual revision vintages are not certified"
+  },
+  "BE|load|2026-08-23T17:00:00+00:00|2280": {
+    "policy": "retrospective_revised_weather_v1",
+    "archive_commit": "51e8a63155636865eea33f66a98e884346cbcfa2",
+    "retrieved_at_utc": "2026-12-01T09:40:27.311181+00:00",
+    "archive_path": "data/raw/BE/load/2026.csv",
+    "used_frame_sha256": "2c2953fede1ca808eb997ba4cadf03802e490ba554baea9a812d2eff684bc502",
+    "original_issue_weather": false,
+    "warning": "Revised merged historical weather proxy; TSO/actual revision vintages are not certified"
+  },
+  "BE|solar|2026-11-26T17:00:00+00:00|30": {
+    "policy": "retrospective_revised_weather_v1",
+    "archive_commit": "51e8a63155636865eea33f66a98e884346cbcfa2",
+    "retrieved_at_utc": "2026-12-01T09:40:27.311181+00:00",
+    "archive_path": "data/raw/BE/solar/2026.csv",
+    "used_frame_sha256": "81711d10038754eef3f3572cb74436e789edd5da8f5ea0310af1caaab3847072",
+    "original_issue_weather": false,
+    "warning": "Revised merged historical weather proxy; TSO/actual revision vintages are not certified"
+  },
+  "BE|solar|2026-08-23T17:00:00+00:00|2280": {
+    "policy": "retrospective_revised_weather_v1",
+    "archive_commit": "51e8a63155636865eea33f66a98e884346cbcfa2",
+    "retrieved_at_utc": "2026-12-01T09:40:27.311181+00:00",
+    "archive_path": "data/raw/BE/solar/2026.csv",
+    "used_frame_sha256": "f57179a5ac73cd66294ec1b289186f4db1903debe8b47215a0133402d0b02d42",
+    "original_issue_weather": false,
+    "warning": "Revised merged historical weather proxy; TSO/actual revision vintages are not certified"
+  },
+  "BE|wind_onshore|2026-11-26T17:00:00+00:00|30": {
+    "policy": "retrospective_revised_weather_v1",
+    "archive_commit": "51e8a63155636865eea33f66a98e884346cbcfa2",
+    "retrieved_at_utc": "2026-12-01T09:40:27.311181+00:00",
+    "archive_path": "data/raw/BE/onshore/2026.csv",
+    "used_frame_sha256": "e6f2f21f8496bbc0d4c2e0e935f79a51a21d811444ac93d61c77fff999bd91cf",
+    "original_issue_weather": false,
+    "warning": "Revised merged historical weather proxy; TSO/actual revision vintages are not certified"
+  },
+  "BE|wind_onshore|2026-08-23T17:00:00+00:00|2280": {
+    "policy": "retrospective_revised_weather_v1",
+    "archive_commit": "51e8a63155636865eea33f66a98e884346cbcfa2",
+    "retrieved_at_utc": "2026-12-01T09:40:27.311181+00:00",
+    "archive_path": "data/raw/BE/onshore/2026.csv",
+    "used_frame_sha256": "e367282f2f4ac47b88283e6d499fbaa3deadf4f4580bec9e33f83db901e420c6",
+    "original_issue_weather": false,
+    "warning": "Revised merged historical weather proxy; TSO/actual revision vintages are not certified"
+  },
+  "BE|wind_offshore|2026-11-26T17:00:00+00:00|30": {
+    "policy": "retrospective_revised_weather_v1",
+    "archive_commit": "51e8a63155636865eea33f66a98e884346cbcfa2",
+    "retrieved_at_utc": "2026-12-01T09:40:27.311181+00:00",
+    "archive_path": "data/raw/BE/offshore/2026.csv",
+    "used_frame_sha256": "85b454cb9fde30f81e9130c6b175d2b6f6cc912c3ab1ab3d274b6e2e7693d476",
+    "original_issue_weather": false,
+    "warning": "Revised merged historical weather proxy; TSO/actual revision vintages are not certified"
+  },
+  "BE|wind_offshore|2026-08-23T17:00:00+00:00|2280": {
+    "policy": "retrospective_revised_weather_v1",
+    "archive_commit": "51e8a63155636865eea33f66a98e884346cbcfa2",
+    "retrieved_at_utc": "2026-12-01T09:40:27.311181+00:00",
+    "archive_path": "data/raw/BE/offshore/2026.csv",
+    "used_frame_sha256": "5655051d967b2bba015ceeb9133c78d30f1619582f9fac4a2755110ba000b61c",
+    "original_issue_weather": false,
+    "warning": "Revised merged historical weather proxy; TSO/actual revision vintages are not certified"
+  },
+  "FR|load|2026-11-26T17:00:00+00:00|30": {
+    "policy": "retrospective_revised_weather_v1",
+    "archive_commit": "51e8a63155636865eea33f66a98e884346cbcfa2",
+    "retrieved_at_utc": "2026-12-01T09:40:27.311181+00:00",
+    "archive_path": "data/raw/FR/load/2026.csv",
+    "used_frame_sha256": "024602169279ef97f17f0f6f05dea96ac5e2b77de138a27fccdf5d3d87b5667b",
+    "original_issue_weather": false,
+    "warning": "Revised merged historical weather proxy; TSO/actual revision vintages are not certified"
+  },
+  "FR|load|2026-08-23T17:00:00+00:00|2280": {
+    "policy": "retrospective_revised_weather_v1",
+    "archive_commit": "51e8a63155636865eea33f66a98e884346cbcfa2",
+    "retrieved_at_utc": "2026-12-01T09:40:27.311181+00:00",
+    "archive_path": "data/raw/FR/load/2026.csv",
+    "used_frame_sha256": "e652e4907892f731db460c002f6d47e8c3fce55119e1219c3758917d02c2611b",
+    "original_issue_weather": false,
+    "warning": "Revised merged historical weather proxy; TSO/actual revision vintages are not certified"
+  },
+  "FR|solar|2026-11-26T17:00:00+00:00|30": {
+    "policy": "retrospective_revised_weather_v1",
+    "archive_commit": "51e8a63155636865eea33f66a98e884346cbcfa2",
+    "retrieved_at_utc": "2026-12-01T09:40:27.311181+00:00",
+    "archive_path": "data/raw/FR/solar/2026.csv",
+    "used_frame_sha256": "7f3740f37d76f3bb6a982b6fc213b04cd5e9eb27fd496cc3ed08fb5e58f5a84a",
+    "original_issue_weather": false,
+    "warning": "Revised merged historical weather proxy; TSO/actual revision vintages are not certified"
+  },
+  "FR|solar|2026-08-23T17:00:00+00:00|2280": {
+    "policy": "retrospective_revised_weather_v1",
+    "archive_commit": "51e8a63155636865eea33f66a98e884346cbcfa2",
+    "retrieved_at_utc": "2026-12-01T09:40:27.311181+00:00",
+    "archive_path": "data/raw/FR/solar/2026.csv",
+    "used_frame_sha256": "64dfd81f0ea24c314bbf72e9e01191202b5fe625e597d7f39d99b78c575a3156",
+    "original_issue_weather": false,
+    "warning": "Revised merged historical weather proxy; TSO/actual revision vintages are not certified"
+  },
+  "FR|wind_onshore|2026-11-26T17:00:00+00:00|30": {
+    "policy": "retrospective_revised_weather_v1",
+    "archive_commit": "51e8a63155636865eea33f66a98e884346cbcfa2",
+    "retrieved_at_utc": "2026-12-01T09:40:27.311181+00:00",
+    "archive_path": "data/raw/FR/onshore/2026.csv",
+    "used_frame_sha256": "a9bb4a97e3311d6c44d62492d217fd90bc0c3104ba45fa0cea3f58ff88cbea44",
+    "original_issue_weather": false,
+    "warning": "Revised merged historical weather proxy; TSO/actual revision vintages are not certified"
+  },
+  "FR|wind_onshore|2026-08-23T17:00:00+00:00|2280": {
+    "policy": "retrospective_revised_weather_v1",
+    "archive_commit": "51e8a63155636865eea33f66a98e884346cbcfa2",
+    "retrieved_at_utc": "2026-12-01T09:40:27.311181+00:00",
+    "archive_path": "data/raw/FR/onshore/2026.csv",
+    "used_frame_sha256": "78119e89d28db758ce496fdc389556149ae6cfec4cf9b37ff5fac2223fee5fca",
+    "original_issue_weather": false,
+    "warning": "Revised merged historical weather proxy; TSO/actual revision vintages are not certified"
+  },
+  "FR|wind_offshore|2026-11-26T17:00:00+00:00|30": {
+    "policy": "retrospective_revised_weather_v1",
+    "archive_commit": "51e8a63155636865eea33f66a98e884346cbcfa2",
+    "retrieved_at_utc": "2026-12-01T09:40:27.311181+00:00",
+    "archive_path": "data/raw/FR/offshore/2026.csv",
+    "used_frame_sha256": "47187b7e5628500fca6523191b202a549ad068ab87591229846b5bf04b1a792b",
+    "original_issue_weather": false,
+    "warning": "Revised merged historical weather proxy; TSO/actual revision vintages are not certified"
+  },
+  "FR|wind_offshore|2026-08-23T17:00:00+00:00|2280": {
+    "policy": "retrospective_revised_weather_v1",
+    "archive_commit": "51e8a63155636865eea33f66a98e884346cbcfa2",
+    "retrieved_at_utc": "2026-12-01T09:40:27.311181+00:00",
+    "archive_path": "data/raw/FR/offshore/2026.csv",
+    "used_frame_sha256": "ea51befa5d41545a5f56b38cae81ec2accad79081832743dee880d2a291e0681",
+    "original_issue_weather": false,
+    "warning": "Revised merged historical weather proxy; TSO/actual revision vintages are not certified"
+  },
+  "DE|load|2026-11-26T17:00:00+00:00|30": {
+    "policy": "retrospective_revised_weather_v1",
+    "archive_commit": "51e8a63155636865eea33f66a98e884346cbcfa2",
+    "retrieved_at_utc": "2026-12-01T09:40:27.311181+00:00",
+    "archive_path": "data/raw/DE/load/2026.csv",
+    "used_frame_sha256": "a8e4ea53626ae3a628d5cdd9563ccefb405d2dd1caa3e4ee9dcb04bab1176bd4",
+    "original_issue_weather": false,
+    "warning": "Revised merged historical weather proxy; TSO/actual revision vintages are not certified"
+  },
+  "DE|load|2026-08-23T17:00:00+00:00|2280": {
+    "policy": "retrospective_revised_weather_v1",
+    "archive_commit": "51e8a63155636865eea33f66a98e884346cbcfa2",
+    "retrieved_at_utc": "2026-12-01T09:40:27.311181+00:00",
+    "archive_path": "data/raw/DE/load/2026.csv",
+    "used_frame_sha256": "62ae656cc383a17dc4a2445a8af47027c3c9a03f74904adc6ee7ea7bc7427704",
+    "original_issue_weather": false,
+    "warning": "Revised merged historical weather proxy; TSO/actual revision vintages are not certified"
+  },
+  "DE|solar|2026-11-26T17:00:00+00:00|30": {
+    "policy": "retrospective_revised_weather_v1",
+    "archive_commit": "51e8a63155636865eea33f66a98e884346cbcfa2",
+    "retrieved_at_utc": "2026-12-01T09:40:27.311181+00:00",
+    "archive_path": "data/raw/DE/solar/2026.csv",
+    "used_frame_sha256": "e7244b028ee2f0e68cfd03c33cf045d88d2e401e8d8696d9d14f3820e789f242",
+    "original_issue_weather": false,
+    "warning": "Revised merged historical weather proxy; TSO/actual revision vintages are not certified"
+  },
+  "DE|solar|2026-08-23T17:00:00+00:00|2280": {
+    "policy": "retrospective_revised_weather_v1",
+    "archive_commit": "51e8a63155636865eea33f66a98e884346cbcfa2",
+    "retrieved_at_utc": "2026-12-01T09:40:27.311181+00:00",
+    "archive_path": "data/raw/DE/solar/2026.csv",
+    "used_frame_sha256": "1a7326711b6a0168f39c38619c8a27b49b67daa2e131e13275e2f2cffc560382",
+    "original_issue_weather": false,
+    "warning": "Revised merged historical weather proxy; TSO/actual revision vintages are not certified"
+  },
+  "DE|wind_onshore|2026-11-26T17:00:00+00:00|30": {
+    "policy": "retrospective_revised_weather_v1",
+    "archive_commit": "51e8a63155636865eea33f66a98e884346cbcfa2",
+    "retrieved_at_utc": "2026-12-01T09:40:27.311181+00:00",
+    "archive_path": "data/raw/DE/onshore/2026.csv",
+    "used_frame_sha256": "89eaf16867d783cb192af913105a885364c02b935eace70339020901fc97aee6",
+    "original_issue_weather": false,
+    "warning": "Revised merged historical weather proxy; TSO/actual revision vintages are not certified"
+  },
+  "DE|wind_onshore|2026-08-23T17:00:00+00:00|2280": {
+    "policy": "retrospective_revised_weather_v1",
+    "archive_commit": "51e8a63155636865eea33f66a98e884346cbcfa2",
+    "retrieved_at_utc": "2026-12-01T09:40:27.311181+00:00",
+    "archive_path": "data/raw/DE/onshore/2026.csv",
+    "used_frame_sha256": "1127fb36392f4381c3e8c800b4ccbaeedf45e7d256fca85639f0388b5670e9ed",
+    "original_issue_weather": false,
+    "warning": "Revised merged historical weather proxy; TSO/actual revision vintages are not certified"
+  },
+  "DE|wind_offshore|2026-11-26T17:00:00+00:00|30": {
+    "policy": "retrospective_revised_weather_v1",
+    "archive_commit": "51e8a63155636865eea33f66a98e884346cbcfa2",
+    "retrieved_at_utc": "2026-12-01T09:40:27.311181+00:00",
+    "archive_path": "data/raw/DE/offshore/2026.csv",
+    "used_frame_sha256": "e499099271a571152273c882c946a0818b127a22ecd9569ce4ec91c3dfc6e9c9",
+    "original_issue_weather": false,
+    "warning": "Revised merged historical weather proxy; TSO/actual revision vintages are not certified"
+  },
+  "DE|wind_offshore|2026-08-23T17:00:00+00:00|2280": {
+    "policy": "retrospective_revised_weather_v1",
+    "archive_commit": "51e8a63155636865eea33f66a98e884346cbcfa2",
+    "retrieved_at_utc": "2026-12-01T09:40:27.311181+00:00",
+    "archive_path": "data/raw/DE/offshore/2026.csv",
+    "used_frame_sha256": "a3a5b04a5cbb0daba11635912dcf476d0ce68f8d2484d28685ea638a312fd6a6",
+    "original_issue_weather": false,
+    "warning": "Revised merged historical weather proxy; TSO/actual revision vintages are not certified"
+  },
+  "DK1|load|2026-11-26T17:00:00+00:00|30": {
+    "policy": "retrospective_revised_weather_v1",
+    "archive_commit": "51e8a63155636865eea33f66a98e884346cbcfa2",
+    "retrieved_at_utc": "2026-12-01T09:40:27.311181+00:00",
+    "archive_path": "data/raw/DK1/load/2026.csv",
+    "used_frame_sha256": "958a99f963ee45bc521e2074662b0f6fa10a01bdc4ba86300d58748e6b9e9ba5",
+    "original_issue_weather": false,
+    "warning": "Revised merged historical weather proxy; TSO/actual revision vintages are not certified"
+  },
+  "DK1|load|2026-08-23T17:00:00+00:00|2280": {
+    "policy": "retrospective_revised_weather_v1",
+    "archive_commit": "51e8a63155636865eea33f66a98e884346cbcfa2",
+    "retrieved_at_utc": "2026-12-01T09:40:27.311181+00:00",
+    "archive_path": "data/raw/DK1/load/2026.csv",
+    "used_frame_sha256": "a761be97c299040db54bec668078a2c51d941d06b0e68551666f66d927583f52",
+    "original_issue_weather": false,
+    "warning": "Revised merged historical weather proxy; TSO/actual revision vintages are not certified"
+  },
+  "DK1|solar|2026-11-26T17:00:00+00:00|30": {
+    "policy": "retrospective_revised_weather_v1",
+    "archive_commit": "51e8a63155636865eea33f66a98e884346cbcfa2",
+    "retrieved_at_utc": "2026-12-01T09:40:27.311181+00:00",
+    "archive_path": "data/raw/DK1/solar/2026.csv",
+    "used_frame_sha256": "8904ecef5ccc8c3390db72a2ddc67a8ceba415c09da27980652b687f411567d8",
+    "original_issue_weather": false,
+    "warning": "Revised merged historical weather proxy; TSO/actual revision vintages are not certified"
+  },
+  "DK1|solar|2026-08-23T17:00:00+00:00|2280": {
+    "policy": "retrospective_revised_weather_v1",
+    "archive_commit": "51e8a63155636865eea33f66a98e884346cbcfa2",
+    "retrieved_at_utc": "2026-12-01T09:40:27.311181+00:00",
+    "archive_path": "data/raw/DK1/solar/2026.csv",
+    "used_frame_sha256": "39c612f43083b264a1e692e7fc807f48f14f858940122f3863e9ac8ee4a4f3b3",
+    "original_issue_weather": false,
+    "warning": "Revised merged historical weather proxy; TSO/actual revision vintages are not certified"
+  },
+  "DK1|wind_onshore|2026-11-26T17:00:00+00:00|30": {
+    "policy": "retrospective_revised_weather_v1",
+    "archive_commit": "51e8a63155636865eea33f66a98e884346cbcfa2",
+    "retrieved_at_utc": "2026-12-01T09:40:27.311181+00:00",
+    "archive_path": "data/raw/DK1/onshore/2026.csv",
+    "used_frame_sha256": "6d747c515ee53121c667dc23c9b369e3b7c977e53fea3f3d07a0065d29e9ca14",
+    "original_issue_weather": false,
+    "warning": "Revised merged historical weather proxy; TSO/actual revision vintages are not certified"
+  },
+  "DK1|wind_onshore|2026-08-23T17:00:00+00:00|2280": {
+    "policy": "retrospective_revised_weather_v1",
+    "archive_commit": "51e8a63155636865eea33f66a98e884346cbcfa2",
+    "retrieved_at_utc": "2026-12-01T09:40:27.311181+00:00",
+    "archive_path": "data/raw/DK1/onshore/2026.csv",
+    "used_frame_sha256": "ca921b8ec9d15cfc413343a0065af6bb8266ead984449dc23904cac82b6283bb",
+    "original_issue_weather": false,
+    "warning": "Revised merged historical weather proxy; TSO/actual revision vintages are not certified"
+  },
+  "DK1|wind_offshore|2026-11-26T17:00:00+00:00|30": {
+    "policy": "retrospective_revised_weather_v1",
+    "archive_commit": "51e8a63155636865eea33f66a98e884346cbcfa2",
+    "retrieved_at_utc": "2026-12-01T09:40:27.311181+00:00",
+    "archive_path": "data/raw/DK1/offshore/2026.csv",
+    "used_frame_sha256": "5926b0e68e0c43af90b7fa769f301ddbdea63468f2c4656f5eeca888d1972fd6",
+    "original_issue_weather": false,
+    "warning": "Revised merged historical weather proxy; TSO/actual revision vintages are not certified"
+  },
+  "DK1|wind_offshore|2026-08-23T17:00:00+00:00|2280": {
+    "policy": "retrospective_revised_weather_v1",
+    "archive_commit": "51e8a63155636865eea33f66a98e884346cbcfa2",
+    "retrieved_at_utc": "2026-12-01T09:40:27.311181+00:00",
+    "archive_path": "data/raw/DK1/offshore/2026.csv",
+    "used_frame_sha256": "0ee638aaf374641ca44c3daac0fa79a0a84d2e403cb9d2b24fc952a1c4fea5a5",
+    "original_issue_weather": false,
+    "warning": "Revised merged historical weather proxy; TSO/actual revision vintages are not certified"
+  },
+  "DK2|load|2026-11-26T17:00:00+00:00|30": {
+    "policy": "retrospective_revised_weather_v1",
+    "archive_commit": "51e8a63155636865eea33f66a98e884346cbcfa2",
+    "retrieved_at_utc": "2026-12-01T09:40:27.311181+00:00",
+    "archive_path": "data/raw/DK2/load/2026.csv",
+    "used_frame_sha256": "252cdb5ddb075414aa80f4a71e834be311f062a39390ffe0ebcbe1c9aff597d0",
+    "original_issue_weather": false,
+    "warning": "Revised merged historical weather proxy; TSO/actual revision vintages are not certified"
+  },
+  "DK2|load|2026-08-23T17:00:00+00:00|2280": {
+    "policy": "retrospective_revised_weather_v1",
+    "archive_commit": "51e8a63155636865eea33f66a98e884346cbcfa2",
+    "retrieved_at_utc": "2026-12-01T09:40:27.311181+00:00",
+    "archive_path": "data/raw/DK2/load/2026.csv",
+    "used_frame_sha256": "0bbeba33a2bc88f68f8da2932b58f830bec72c1511828578f0abb6351ea80e80",
+    "original_issue_weather": false,
+    "warning": "Revised merged historical weather proxy; TSO/actual revision vintages are not certified"
+  },
+  "DK2|solar|2026-11-26T17:00:00+00:00|30": {
+    "policy": "retrospective_revised_weather_v1",
+    "archive_commit": "51e8a63155636865eea33f66a98e884346cbcfa2",
+    "retrieved_at_utc": "2026-12-01T09:40:27.311181+00:00",
+    "archive_path": "data/raw/DK2/solar/2026.csv",
+    "used_frame_sha256": "5c7c1bac087a7786a265bb743f82cf22b2efde3a8e404cc565f1559cad4fae20",
+    "original_issue_weather": false,
+    "warning": "Revised merged historical weather proxy; TSO/actual revision vintages are not certified"
+  },
+  "DK2|solar|2026-08-23T17:00:00+00:00|2280": {
+    "policy": "retrospective_revised_weather_v1",
+    "archive_commit": "51e8a63155636865eea33f66a98e884346cbcfa2",
+    "retrieved_at_utc": "2026-12-01T09:40:27.311181+00:00",
+    "archive_path": "data/raw/DK2/solar/2026.csv",
+    "used_frame_sha256": "be843913afbfb676cf21415e8f583996e87224d682b22f59af85a00d73e04ffb",
+    "original_issue_weather": false,
+    "warning": "Revised merged historical weather proxy; TSO/actual revision vintages are not certified"
+  },
+  "DK2|wind_onshore|2026-11-26T17:00:00+00:00|30": {
+    "policy": "retrospective_revised_weather_v1",
+    "archive_commit": "51e8a63155636865eea33f66a98e884346cbcfa2",
+    "retrieved_at_utc": "2026-12-01T09:40:27.311181+00:00",
+    "archive_path": "data/raw/DK2/onshore/2026.csv",
+    "used_frame_sha256": "3236ae67d30339f2ca25ba3476c6cacf1ea4e8fdb24ebe7749e75092d361cefd",
+    "original_issue_weather": false,
+    "warning": "Revised merged historical weather proxy; TSO/actual revision vintages are not certified"
+  },
+  "DK2|wind_onshore|2026-08-23T17:00:00+00:00|2280": {
+    "policy": "retrospective_revised_weather_v1",
+    "archive_commit": "51e8a63155636865eea33f66a98e884346cbcfa2",
+    "retrieved_at_utc": "2026-12-01T09:40:27.311181+00:00",
+    "archive_path": "data/raw/DK2/onshore/2026.csv",
+    "used_frame_sha256": "cf8ad55c4a677c843d2668d80784e80f957549fa047b6d184a934f3762286f6d",
+    "original_issue_weather": false,
+    "warning": "Revised merged historical weather proxy; TSO/actual revision vintages are not certified"
+  },
+  "DK2|wind_offshore|2026-11-26T17:00:00+00:00|30": {
+    "policy": "retrospective_revised_weather_v1",
+    "archive_commit": "51e8a63155636865eea33f66a98e884346cbcfa2",
+    "retrieved_at_utc": "2026-12-01T09:40:27.311181+00:00",
+    "archive_path": "data/raw/DK2/offshore/2026.csv",
+    "used_frame_sha256": "cc05b2167c65758e554feecd0f08ce750385dccc1709c7d27c47eebd274679b6",
+    "original_issue_weather": false,
+    "warning": "Revised merged historical weather proxy; TSO/actual revision vintages are not certified"
+  },
+  "DK2|wind_offshore|2026-08-23T17:00:00+00:00|2280": {
+    "policy": "retrospective_revised_weather_v1",
+    "archive_commit": "51e8a63155636865eea33f66a98e884346cbcfa2",
+    "retrieved_at_utc": "2026-12-01T09:40:27.311181+00:00",
+    "archive_path": "data/raw/DK2/offshore/2026.csv",
+    "used_frame_sha256": "0c36a40c16345af72a106bbc75c23d29cfe28f6888217603f2322752e9c8ec90",
+    "original_issue_weather": false,
+    "warning": "Revised merged historical weather proxy; TSO/actual revision vintages are not certified"
+  },
+  "ES|load|2026-11-26T17:00:00+00:00|30": {
+    "policy": "retrospective_revised_weather_v1",
+    "archive_commit": "51e8a63155636865eea33f66a98e884346cbcfa2",
+    "retrieved_at_utc": "2026-12-01T09:40:27.311181+00:00",
+    "archive_path": "data/raw/ES/load/2026.csv",
+    "used_frame_sha256": "87b4be0c6a91963b22399caba7c757463e64bce4409395956bf108295e06b751",
+    "original_issue_weather": false,
+    "warning": "Revised merged historical weather proxy; TSO/actual revision vintages are not certified"
+  },
+  "ES|load|2026-08-23T17:00:00+00:00|2280": {
+    "policy": "retrospective_revised_weather_v1",
+    "archive_commit": "51e8a63155636865eea33f66a98e884346cbcfa2",
+    "retrieved_at_utc": "2026-12-01T09:40:27.311181+00:00",
+    "archive_path": "data/raw/ES/load/2026.csv",
+    "used_frame_sha256": "a2591bd056ca89373d50d14fc6eb56f0ece02be92da7f1858e60e3e3529e98cf",
+    "original_issue_weather": false,
+    "warning": "Revised merged historical weather proxy; TSO/actual revision vintages are not certified"
+  },
+  "ES|solar|2026-11-26T17:00:00+00:00|30": {
+    "policy": "retrospective_revised_weather_v1",
+    "archive_commit": "51e8a63155636865eea33f66a98e884346cbcfa2",
+    "retrieved_at_utc": "2026-12-01T09:40:27.311181+00:00",
+    "archive_path": "data/raw/ES/solar/2026.csv",
+    "used_frame_sha256": "915bf05b88b42e5f624a24e2d2a4b01359700f56a782d37e8a44d02aa7a70400",
+    "original_issue_weather": false,
+    "warning": "Revised merged historical weather proxy; TSO/actual revision vintages are not certified"
+  },
+  "ES|solar|2026-08-23T17:00:00+00:00|2280": {
+    "policy": "retrospective_revised_weather_v1",
+    "archive_commit": "51e8a63155636865eea33f66a98e884346cbcfa2",
+    "retrieved_at_utc": "2026-12-01T09:40:27.311181+00:00",
+    "archive_path": "data/raw/ES/solar/2026.csv",
+    "used_frame_sha256": "1b83a16a760e062bef4f1b4065c6de9bade2716eef20e42b18776b6addb5ef85",
+    "original_issue_weather": false,
+    "warning": "Revised merged historical weather proxy; TSO/actual revision vintages are not certified"
+  },
+  "ES|wind_onshore|2026-11-26T17:00:00+00:00|30": {
+    "policy": "retrospective_revised_weather_v1",
+    "archive_commit": "51e8a63155636865eea33f66a98e884346cbcfa2",
+    "retrieved_at_utc": "2026-12-01T09:40:27.311181+00:00",
+    "archive_path": "data/raw/ES/onshore/2026.csv",
+    "used_frame_sha256": "2669c752320b7d9fbe3fd82fe4396982f4194ddbcd2950ed006e2448f7f217f7",
+    "original_issue_weather": false,
+    "warning": "Revised merged historical weather proxy; TSO/actual revision vintages are not certified"
+  },
+  "ES|wind_onshore|2026-08-23T17:00:00+00:00|2280": {
+    "policy": "retrospective_revised_weather_v1",
+    "archive_commit": "51e8a63155636865eea33f66a98e884346cbcfa2",
+    "retrieved_at_utc": "2026-12-01T09:40:27.311181+00:00",
+    "archive_path": "data/raw/ES/onshore/2026.csv",
+    "used_frame_sha256": "ca3397c734fe7ce557df9757ff77bc6a3fe9bf39b902661a5a53cf74740ca832",
+    "original_issue_weather": false,
+    "warning": "Revised merged historical weather proxy; TSO/actual revision vintages are not certified"
+  },
+  "PT|load|2026-11-26T17:00:00+00:00|30": {
+    "policy": "retrospective_revised_weather_v1",
+    "archive_commit": "51e8a63155636865eea33f66a98e884346cbcfa2",
+    "retrieved_at_utc": "2026-12-01T09:40:27.311181+00:00",
+    "archive_path": "data/raw/PT/load/2026.csv",
+    "used_frame_sha256": "f3e945721edb4f5eb5ff53f5a60f5b0e8025a648a53dad1315ccdc0021e9279c",
+    "original_issue_weather": false,
+    "warning": "Revised merged historical weather proxy; TSO/actual revision vintages are not certified"
+  },
+  "PT|load|2026-08-23T17:00:00+00:00|2280": {
+    "policy": "retrospective_revised_weather_v1",
+    "archive_commit": "51e8a63155636865eea33f66a98e884346cbcfa2",
+    "retrieved_at_utc": "2026-12-01T09:40:27.311181+00:00",
+    "archive_path": "data/raw/PT/load/2026.csv",
+    "used_frame_sha256": "a7ab0c59d7bda355fb16998410fb084c253b6877aa36a7de05f1c2ba83ffb01f",
+    "original_issue_weather": false,
+    "warning": "Revised merged historical weather proxy; TSO/actual revision vintages are not certified"
+  },
+  "PT|solar|2026-11-26T17:00:00+00:00|30": {
+    "policy": "retrospective_revised_weather_v1",
+    "archive_commit": "51e8a63155636865eea33f66a98e884346cbcfa2",
+    "retrieved_at_utc": "2026-12-01T09:40:27.311181+00:00",
+    "archive_path": "data/raw/PT/solar/2026.csv",
+    "used_frame_sha256": "5c65c7445f2b963dc1c659b2122600a39be5fc0c159e73cd79bec923453b2b45",
+    "original_issue_weather": false,
+    "warning": "Revised merged historical weather proxy; TSO/actual revision vintages are not certified"
+  },
+  "PT|solar|2026-08-23T17:00:00+00:00|2280": {
+    "policy": "retrospective_revised_weather_v1",
+    "archive_commit": "51e8a63155636865eea33f66a98e884346cbcfa2",
+    "retrieved_at_utc": "2026-12-01T09:40:27.311181+00:00",
+    "archive_path": "data/raw/PT/solar/2026.csv",
+    "used_frame_sha256": "732d01c63ed92d0f6fc96329a9c7d305366b3a646e587891413ff702c3c68531",
+    "original_issue_weather": false,
+    "warning": "Revised merged historical weather proxy; TSO/actual revision vintages are not certified"
+  },
+  "PT|wind_onshore|2026-11-26T17:00:00+00:00|30": {
+    "policy": "retrospective_revised_weather_v1",
+    "archive_commit": "51e8a63155636865eea33f66a98e884346cbcfa2",
+    "retrieved_at_utc": "2026-12-01T09:40:27.311181+00:00",
+    "archive_path": "data/raw/PT/onshore/2026.csv",
+    "used_frame_sha256": "19049d37766dc43978e6a44c3ffb26368bd691ad72f0bbf39fe5c681324d4809",
+    "original_issue_weather": false,
+    "warning": "Revised merged historical weather proxy; TSO/actual revision vintages are not certified"
+  },
+  "PT|wind_onshore|2026-08-23T17:00:00+00:00|2280": {
+    "policy": "retrospective_revised_weather_v1",
+    "archive_commit": "51e8a63155636865eea33f66a98e884346cbcfa2",
+    "retrieved_at_utc": "2026-12-01T09:40:27.311181+00:00",
+    "archive_path": "data/raw/PT/onshore/2026.csv",
+    "used_frame_sha256": "4166c8a6954facbc83a15dc74ab198dfbfd64a24c6aad22e95c0c6facb98d4c5",
+    "original_issue_weather": false,
+    "warning": "Revised merged historical weather proxy; TSO/actual revision vintages are not certified"
+  },
+  "PT|wind_offshore|2026-11-26T17:00:00+00:00|30": {
+    "policy": "retrospective_revised_weather_v1",
+    "archive_commit": "51e8a63155636865eea33f66a98e884346cbcfa2",
+    "retrieved_at_utc": "2026-12-01T09:40:27.311181+00:00",
+    "archive_path": "data/raw/PT/offshore/2026.csv",
+    "used_frame_sha256": "8c060bbca20d851d8dcd36a6b59a3924271ef20f5bc6a3cf9f990a14cfaf7075",
+    "original_issue_weather": false,
+    "warning": "Revised merged historical weather proxy; TSO/actual revision vintages are not certified"
+  },
+  "PT|wind_offshore|2026-08-23T17:00:00+00:00|2280": {
+    "policy": "retrospective_revised_weather_v1",
+    "archive_commit": "51e8a63155636865eea33f66a98e884346cbcfa2",
+    "retrieved_at_utc": "2026-12-01T09:40:27.311181+00:00",
+    "archive_path": "data/raw/PT/offshore/2026.csv",
+    "used_frame_sha256": "c1e1839ce13b754b677c323083ed83f916fcdfdaff1211db2a7a6047cb9e3478",
+    "original_issue_weather": false,
+    "warning": "Revised merged historical weather proxy; TSO/actual revision vintages are not certified"
+  },
+  "BE|load|2026-11-27T17:00:00+00:00|30": {
+    "policy": "retrospective_revised_weather_v1",
+    "archive_commit": "51e8a63155636865eea33f66a98e884346cbcfa2",
+    "retrieved_at_utc": "2026-12-01T09:40:27.311181+00:00",
+    "archive_path": "data/raw/BE/load/2026.csv",
+    "used_frame_sha256": "3e41bd981f43372142a9b66cc2b7a060ad6f260dc164625848731512cf631898",
+    "original_issue_weather": false,
+    "warning": "Revised merged historical weather proxy; TSO/actual revision vintages are not certified"
+  },
+  "BE|load|2026-08-24T17:00:00+00:00|2280": {
+    "policy": "retrospective_revised_weather_v1",
+    "archive_commit": "51e8a63155636865eea33f66a98e884346cbcfa2",
+    "retrieved_at_utc": "2026-12-01T09:40:27.311181+00:00",
+    "archive_path": "data/raw/BE/load/2026.csv",
+    "used_frame_sha256": "2e0f6ca56715a75d22c7893a0905dc31b566a3028562ce95a24058934a1afcb6",
+    "original_issue_weather": false,
+    "warning": "Revised merged historical weather proxy; TSO/actual revision vintages are not certified"
+  },
+  "BE|solar|2026-11-27T17:00:00+00:00|30": {
+    "policy": "retrospective_revised_weather_v1",
+    "archive_commit": "51e8a63155636865eea33f66a98e884346cbcfa2",
+    "retrieved_at_utc": "2026-12-01T09:40:27.311181+00:00",
+    "archive_path": "data/raw/BE/solar/2026.csv",
+    "used_frame_sha256": "a51bdeca2ab3dd2a6da93d2202070d8af18d2fefd2cae5209f0f52046cde0604",
+    "original_issue_weather": false,
+    "warning": "Revised merged historical weather proxy; TSO/actual revision vintages are not certified"
+  },
+  "BE|solar|2026-08-24T17:00:00+00:00|2280": {
+    "policy": "retrospective_revised_weather_v1",
+    "archive_commit": "51e8a63155636865eea33f66a98e884346cbcfa2",
+    "retrieved_at_utc": "2026-12-01T09:40:27.311181+00:00",
+    "archive_path": "data/raw/BE/solar/2026.csv",
+    "used_frame_sha256": "424bcab3501bf7dfdd92e8ab5a141e98c8507ca54441fca41455bda8ccc07b09",
+    "original_issue_weather": false,
+    "warning": "Revised merged historical weather proxy; TSO/actual revision vintages are not certified"
+  },
+  "BE|wind_onshore|2026-11-27T17:00:00+00:00|30": {
+    "policy": "retrospective_revised_weather_v1",
+    "archive_commit": "51e8a63155636865eea33f66a98e884346cbcfa2",
+    "retrieved_at_utc": "2026-12-01T09:40:27.311181+00:00",
+    "archive_path": "data/raw/BE/onshore/2026.csv",
+    "used_frame_sha256": "8cffc7212a767c4112c56a045a6849eaa44f4394a60a38589c6ad689fc6ddba3",
+    "original_issue_weather": false,
+    "warning": "Revised merged historical weather proxy; TSO/actual revision vintages are not certified"
+  },
+  "BE|wind_onshore|2026-08-24T17:00:00+00:00|2280": {
+    "policy": "retrospective_revised_weather_v1",
+    "archive_commit": "51e8a63155636865eea33f66a98e884346cbcfa2",
+    "retrieved_at_utc": "2026-12-01T09:40:27.311181+00:00",
+    "archive_path": "data/raw/BE/onshore/2026.csv",
+    "used_frame_sha256": "06963f9826c9b3e167a037befbbc45c0217158e094facfeee1e97c03e067bf27",
+    "original_issue_weather": false,
+    "warning": "Revised merged historical weather proxy; TSO/actual revision vintages are not certified"
+  },
+  "BE|wind_offshore|2026-11-27T17:00:00+00:00|30": {
+    "policy": "retrospective_revised_weather_v1",
+    "archive_commit": "51e8a63155636865eea33f66a98e884346cbcfa2",
+    "retrieved_at_utc": "2026-12-01T09:40:27.311181+00:00",
+    "archive_path": "data/raw/BE/offshore/2026.csv",
+    "used_frame_sha256": "088c60dcf66488ef1f37b76b7db8e9610cb00b5918c6ec71258885aaec65a3b4",
+    "original_issue_weather": false,
+    "warning": "Revised merged historical weather proxy; TSO/actual revision vintages are not certified"
+  },
+  "BE|wind_offshore|2026-08-24T17:00:00+00:00|2280": {
+    "policy": "retrospective_revised_weather_v1",
+    "archive_commit": "51e8a63155636865eea33f66a98e884346cbcfa2",
+    "retrieved_at_utc": "2026-12-01T09:40:27.311181+00:00",
+    "archive_path": "data/raw/BE/offshore/2026.csv",
+    "used_frame_sha256": "373f5f8b0248849b90920c6f83e14670260003f1f2fdb4b4b955b1d41e8243c5",
+    "original_issue_weather": false,
+    "warning": "Revised merged historical weather proxy; TSO/actual revision vintages are not certified"
+  },
+  "FR|load|2026-11-27T17:00:00+00:00|30": {
+    "policy": "retrospective_revised_weather_v1",
+    "archive_commit": "51e8a63155636865eea33f66a98e884346cbcfa2",
+    "retrieved_at_utc": "2026-12-01T09:40:27.311181+00:00",
+    "archive_path": "data/raw/FR/load/2026.csv",
+    "used_frame_sha256": "cd6612cbf5babe292430d0efaead27902aec698f64bab1d16ad5e7c75b6131f2",
+    "original_issue_weather": false,
+    "warning": "Revised merged historical weather proxy; TSO/actual revision vintages are not certified"
+  },
+  "FR|load|2026-08-24T17:00:00+00:00|2280": {
+    "policy": "retrospective_revised_weather_v1",
+    "archive_commit": "51e8a63155636865eea33f66a98e884346cbcfa2",
+    "retrieved_at_utc": "2026-12-01T09:40:27.311181+00:00",
+    "archive_path": "data/raw/FR/load/2026.csv",
+    "used_frame_sha256": "e45bce06c43ce7990b7d75a5ca116e4971a5328ae0b9fbbed084ca5f5483228f",
+    "original_issue_weather": false,
+    "warning": "Revised merged historical weather proxy; TSO/actual revision vintages are not certified"
+  },
+  "FR|solar|2026-11-27T17:00:00+00:00|30": {
+    "policy": "retrospective_revised_weather_v1",
+    "archive_commit": "51e8a63155636865eea33f66a98e884346cbcfa2",
+    "retrieved_at_utc": "2026-12-01T09:40:27.311181+00:00",
+    "archive_path": "data/raw/FR/solar/2026.csv",
+    "used_frame_sha256": "97b18a1d45806761e15737331533d02e143d2be5d25a07d6b5823390b6d84da1",
+    "original_issue_weather": false,
+    "warning": "Revised merged historical weather proxy; TSO/actual revision vintages are not certified"
+  },
+  "FR|solar|2026-08-24T17:00:00+00:00|2280": {
+    "policy": "retrospective_revised_weather_v1",
+    "archive_commit": "51e8a63155636865eea33f66a98e884346cbcfa2",
+    "retrieved_at_utc": "2026-12-01T09:40:27.311181+00:00",
+    "archive_path": "data/raw/FR/solar/2026.csv",
+    "used_frame_sha256": "52f0e187771d4428f32b787e87766d4abd8fdd939a0580146d9d36283a24d137",
+    "original_issue_weather": false,
+    "warning": "Revised merged historical weather proxy; TSO/actual revision vintages are not certified"
+  },
+  "FR|wind_onshore|2026-11-27T17:00:00+00:00|30": {
+    "policy": "retrospective_revised_weather_v1",
+    "archive_commit": "51e8a63155636865eea33f66a98e884346cbcfa2",
+    "retrieved_at_utc": "2026-12-01T09:40:27.311181+00:00",
+    "archive_path": "data/raw/FR/onshore/2026.csv",
+    "used_frame_sha256": "7f5e72987668897af5d69bbb5f90f41915758c39b7b424f9e917fca7820d5331",
+    "original_issue_weather": false,
+    "warning": "Revised merged historical weather proxy; TSO/actual revision vintages are not certified"
+  },
+  "FR|wind_onshore|2026-08-24T17:00:00+00:00|2280": {
+    "policy": "retrospective_revised_weather_v1",
+    "archive_commit": "51e8a63155636865eea33f66a98e884346cbcfa2",
+    "retrieved_at_utc": "2026-12-01T09:40:27.311181+00:00",
+    "archive_path": "data/raw/FR/onshore/2026.csv",
+    "used_frame_sha256": "357ef981f345b2f53aaa536af801b241d41c507f1b9b4ef5bdb552dadb6119c4",
+    "original_issue_weather": false,
+    "warning": "Revised merged historical weather proxy; TSO/actual revision vintages are not certified"
+  },
+  "FR|wind_offshore|2026-11-27T17:00:00+00:00|30": {
+    "policy": "retrospective_revised_weather_v1",
+    "archive_commit": "51e8a63155636865eea33f66a98e884346cbcfa2",
+    "retrieved_at_utc": "2026-12-01T09:40:27.311181+00:00",
+    "archive_path": "data/raw/FR/offshore/2026.csv",
+    "used_frame_sha256": "f49244ccfbf427b184b3d313afe3c50ed8ce171a23530c6954100520b79aa854",
+    "original_issue_weather": false,
+    "warning": "Revised merged historical weather proxy; TSO/actual revision vintages are not certified"
+  },
+  "FR|wind_offshore|2026-08-24T17:00:00+00:00|2280": {
+    "policy": "retrospective_revised_weather_v1",
+    "archive_commit": "51e8a63155636865eea33f66a98e884346cbcfa2",
+    "retrieved_at_utc": "2026-12-01T09:40:27.311181+00:00",
+    "archive_path": "data/raw/FR/offshore/2026.csv",
+    "used_frame_sha256": "a7e1aa5461234274f9e0c6ca9be89b08b27b726af4ae19e0bd2de816ed4d21fc",
+    "original_issue_weather": false,
+    "warning": "Revised merged historical weather proxy; TSO/actual revision vintages are not certified"
+  },
+  "DE|load|2026-11-27T17:00:00+00:00|30": {
+    "policy": "retrospective_revised_weather_v1",
+    "archive_commit": "51e8a63155636865eea33f66a98e884346cbcfa2",
+    "retrieved_at_utc": "2026-12-01T09:40:27.311181+00:00",
+    "archive_path": "data/raw/DE/load/2026.csv",
+    "used_frame_sha256": "6fb4460d1b1af62164c80b3ecfdc6c0d2bdd978dccdf907d455b583e3ec349a9",
+    "original_issue_weather": false,
+    "warning": "Revised merged historical weather proxy; TSO/actual revision vintages are not certified"
+  },
+  "DE|load|2026-08-24T17:00:00+00:00|2280": {
+    "policy": "retrospective_revised_weather_v1",
+    "archive_commit": "51e8a63155636865eea33f66a98e884346cbcfa2",
+    "retrieved_at_utc": "2026-12-01T09:40:27.311181+00:00",
+    "archive_path": "data/raw/DE/load/2026.csv",
+    "used_frame_sha256": "186fe35c4326bd9cad057b3cb73a189ee731a52ef7a93e121fc1e592e7cab74f",
+    "original_issue_weather": false,
+    "warning": "Revised merged historical weather proxy; TSO/actual revision vintages are not certified"
+  },
+  "DE|solar|2026-11-27T17:00:00+00:00|30": {
+    "policy": "retrospective_revised_weather_v1",
+    "archive_commit": "51e8a63155636865eea33f66a98e884346cbcfa2",
+    "retrieved_at_utc": "2026-12-01T09:40:27.311181+00:00",
+    "archive_path": "data/raw/DE/solar/2026.csv",
+    "used_frame_sha256": "7edcce325c940e0342a6403603a82881f8a451ebf7ad246a6d13e53ac5681d21",
+    "original_issue_weather": false,
+    "warning": "Revised merged historical weather proxy; TSO/actual revision vintages are not certified"
+  },
+  "DE|solar|2026-08-24T17:00:00+00:00|2280": {
+    "policy": "retrospective_revised_weather_v1",
+    "archive_commit": "51e8a63155636865eea33f66a98e884346cbcfa2",
+    "retrieved_at_utc": "2026-12-01T09:40:27.311181+00:00",
+    "archive_path": "data/raw/DE/solar/2026.csv",
+    "used_frame_sha256": "68d7b71fa341716a8e49c037b7fc1f6be5e7b90db01a57c61b890a08cf6dbcd0",
+    "original_issue_weather": false,
+    "warning": "Revised merged historical weather proxy; TSO/actual revision vintages are not certified"
+  },
+  "DE|wind_onshore|2026-11-27T17:00:00+00:00|30": {
+    "policy": "retrospective_revised_weather_v1",
+    "archive_commit": "51e8a63155636865eea33f66a98e884346cbcfa2",
+    "retrieved_at_utc": "2026-12-01T09:40:27.311181+00:00",
+    "archive_path": "data/raw/DE/onshore/2026.csv",
+    "used_frame_sha256": "2b9f39f5db1576be9336d7691a13ef27b295a1f7f4dc340b1ea3b216abd13fdd",
+    "original_issue_weather": false,
+    "warning": "Revised merged historical weather proxy; TSO/actual revision vintages are not certified"
+  },
+  "DE|wind_onshore|2026-08-24T17:00:00+00:00|2280": {
+    "policy": "retrospective_revised_weather_v1",
+    "archive_commit": "51e8a63155636865eea33f66a98e884346cbcfa2",
+    "retrieved_at_utc": "2026-12-01T09:40:27.311181+00:00",
+    "archive_path": "data/raw/DE/onshore/2026.csv",
+    "used_frame_sha256": "f7c563ad11871c402a48f45f5d80dc9496ff08b523ec167f0226b4e9771b8e42",
+    "original_issue_weather": false,
+    "warning": "Revised merged historical weather proxy; TSO/actual revision vintages are not certified"
+  },
+  "DE|wind_offshore|2026-11-27T17:00:00+00:00|30": {
+    "policy": "retrospective_revised_weather_v1",
+    "archive_commit": "51e8a63155636865eea33f66a98e884346cbcfa2",
+    "retrieved_at_utc": "2026-12-01T09:40:27.311181+00:00",
+    "archive_path": "data/raw/DE/offshore/2026.csv",
+    "used_frame_sha256": "de4ba3beb2132f3e741c628aa11e3fd4087654489ec1a32f3ace28418a8388b1",
+    "original_issue_weather": false,
+    "warning": "Revised merged historical weather proxy; TSO/actual revision vintages are not certified"
+  },
+  "DE|wind_offshore|2026-08-24T17:00:00+00:00|2280": {
+    "policy": "retrospective_revised_weather_v1",
+    "archive_commit": "51e8a63155636865eea33f66a98e884346cbcfa2",
+    "retrieved_at_utc": "2026-12-01T09:40:27.311181+00:00",
+    "archive_path": "data/raw/DE/offshore/2026.csv",
+    "used_frame_sha256": "69e188667a47b0de91bf97347fc67c3574b952d12a34be0e5c2bed6f24a525d3",
+    "original_issue_weather": false,
+    "warning": "Revised merged historical weather proxy; TSO/actual revision vintages are not certified"
+  },
+  "DK1|load|2026-11-27T17:00:00+00:00|30": {
+    "policy": "retrospective_revised_weather_v1",
+    "archive_commit": "51e8a63155636865eea33f66a98e884346cbcfa2",
+    "retrieved_at_utc": "2026-12-01T09:40:27.311181+00:00",
+    "archive_path": "data/raw/DK1/load/2026.csv",
+    "used_frame_sha256": "3c6f3d976dc037dcb819e39620730d9fa1c1a104cd934181867d2caf8c7bc76e",
+    "original_issue_weather": false,
+    "warning": "Revised merged historical weather proxy; TSO/actual revision vintages are not certified"
+  },
+  "DK1|load|2026-08-24T17:00:00+00:00|2280": {
+    "policy": "retrospective_revised_weather_v1",
+    "archive_commit": "51e8a63155636865eea33f66a98e884346cbcfa2",
+    "retrieved_at_utc": "2026-12-01T09:40:27.311181+00:00",
+    "archive_path": "data/raw/DK1/load/2026.csv",
+    "used_frame_sha256": "67b78788257dcadb3b026e48f3d67bb85cb99fd60f7027571d5757a8d4d37d2f",
+    "original_issue_weather": false,
+    "warning": "Revised merged historical weather proxy; TSO/actual revision vintages are not certified"
+  },
+  "DK1|solar|2026-11-27T17:00:00+00:00|30": {
+    "policy": "retrospective_revised_weather_v1",
+    "archive_commit": "51e8a63155636865eea33f66a98e884346cbcfa2",
+    "retrieved_at_utc": "2026-12-01T09:40:27.311181+00:00",
+    "archive_path": "data/raw/DK1/solar/2026.csv",
+    "used_frame_sha256": "b6a302ce810e097ab17391d52e4dace00a1cd3fe87e6d45ff96583eba0750791",
+    "original_issue_weather": false,
+    "warning": "Revised merged historical weather proxy; TSO/actual revision vintages are not certified"
+  },
+  "DK1|solar|2026-08-24T17:00:00+00:00|2280": {
+    "policy": "retrospective_revised_weather_v1",
+    "archive_commit": "51e8a63155636865eea33f66a98e884346cbcfa2",
+    "retrieved_at_utc": "2026-12-01T09:40:27.311181+00:00",
+    "archive_path": "data/raw/DK1/solar/2026.csv",
+    "used_frame_sha256": "d41739df812553120ed2a8c8d14e08e4f7631cc39cd1ec472e8c2c3beabbf658",
+    "original_issue_weather": false,
+    "warning": "Revised merged historical weather proxy; TSO/actual revision vintages are not certified"
+  },
+  "DK1|wind_onshore|2026-11-27T17:00:00+00:00|30": {
+    "policy": "retrospective_revised_weather_v1",
+    "archive_commit": "51e8a63155636865eea33f66a98e884346cbcfa2",
+    "retrieved_at_utc": "2026-12-01T09:40:27.311181+00:00",
+    "archive_path": "data/raw/DK1/onshore/2026.csv",
+    "used_frame_sha256": "e44bfc099ed7cd4465d4a53d5bbc91aa83a774dfb57ea4c7ba56742e9747c6d6",
+    "original_issue_weather": false,
+    "warning": "Revised merged historical weather proxy; TSO/actual revision vintages are not certified"
+  },
+  "DK1|wind_onshore|2026-08-24T17:00:00+00:00|2280": {
+    "policy": "retrospective_revised_weather_v1",
+    "archive_commit": "51e8a63155636865eea33f66a98e884346cbcfa2",
+    "retrieved_at_utc": "2026-12-01T09:40:27.311181+00:00",
+    "archive_path": "data/raw/DK1/onshore/2026.csv",
+    "used_frame_sha256": "0dfc0b52af5cf0ad6821d82059483bca7bff87d1e82461e58be08366e6211c34",
+    "original_issue_weather": false,
+    "warning": "Revised merged historical weather proxy; TSO/actual revision vintages are not certified"
+  },
+  "DK1|wind_offshore|2026-11-27T17:00:00+00:00|30": {
+    "policy": "retrospective_revised_weather_v1",
+    "archive_commit": "51e8a63155636865eea33f66a98e884346cbcfa2",
+    "retrieved_at_utc": "2026-12-01T09:40:27.311181+00:00",
+    "archive_path": "data/raw/DK1/offshore/2026.csv",
+    "used_frame_sha256": "e1fc8bb88fe77399603c8a6613436c02399e358cd8bfdbfe581e2b9669c52a63",
+    "original_issue_weather": false,
+    "warning": "Revised merged historical weather proxy; TSO/actual revision vintages are not certified"
+  },
+  "DK1|wind_offshore|2026-08-24T17:00:00+00:00|2280": {
+    "policy": "retrospective_revised_weather_v1",
+    "archive_commit": "51e8a63155636865eea33f66a98e884346cbcfa2",
+    "retrieved_at_utc": "2026-12-01T09:40:27.311181+00:00",
+    "archive_path": "data/raw/DK1/offshore/2026.csv",
+    "used_frame_sha256": "f039876983fb9e201dea5461627aa34c13c23ccb2339fb2ab2b3bdb4f6e10b66",
+    "original_issue_weather": false,
+    "warning": "Revised merged historical weather proxy; TSO/actual revision vintages are not certified"
+  },
+  "DK2|load|2026-11-27T17:00:00+00:00|30": {
+    "policy": "retrospective_revised_weather_v1",
+    "archive_commit": "51e8a63155636865eea33f66a98e884346cbcfa2",
+    "retrieved_at_utc": "2026-12-01T09:40:27.311181+00:00",
+    "archive_path": "data/raw/DK2/load/2026.csv",
+    "used_frame_sha256": "98a9c6d1101100a5b180f76fc358a5f0fb54d5a4a8e6a3f9544e3aa1eb23ea37",
+    "original_issue_weather": false,
+    "warning": "Revised merged historical weather proxy; TSO/actual revision vintages are not certified"
+  },
+  "DK2|load|2026-08-24T17:00:00+00:00|2280": {
+    "policy": "retrospective_revised_weather_v1",
+    "archive_commit": "51e8a63155636865eea33f66a98e884346cbcfa2",
+    "retrieved_at_utc": "2026-12-01T09:40:27.311181+00:00",
+    "archive_path": "data/raw/DK2/load/2026.csv",
+    "used_frame_sha256": "680a73f0b34916d43d6abe8486d5f1e46a2b7942978d5ff405385de3617e8bc3",
+    "original_issue_weather": false,
+    "warning": "Revised merged historical weather proxy; TSO/actual revision vintages are not certified"
+  },
+  "DK2|solar|2026-11-27T17:00:00+00:00|30": {
+    "policy": "retrospective_revised_weather_v1",
+    "archive_commit": "51e8a63155636865eea33f66a98e884346cbcfa2",
+    "retrieved_at_utc": "2026-12-01T09:40:27.311181+00:00",
+    "archive_path": "data/raw/DK2/solar/2026.csv",
+    "used_frame_sha256": "60b3a832c664c51f401af9bc1dd0c3b6b2532f82edd2cd2efe8a7ae3ef549d2c",
+    "original_issue_weather": false,
+    "warning": "Revised merged historical weather proxy; TSO/actual revision vintages are not certified"
+  },
+  "DK2|solar|2026-08-24T17:00:00+00:00|2280": {
+    "policy": "retrospective_revised_weather_v1",
+    "archive_commit": "51e8a63155636865eea33f66a98e884346cbcfa2",
+    "retrieved_at_utc": "2026-12-01T09:40:27.311181+00:00",
+    "archive_path": "data/raw/DK2/solar/2026.csv",
+    "used_frame_sha256": "ff71c7c7d0a8b4083937b4ca01e014d7277606c5b32a3c809464d802a57e5421",
+    "original_issue_weather": false,
+    "warning": "Revised merged historical weather proxy; TSO/actual revision vintages are not certified"
+  },
+  "DK2|wind_onshore|2026-11-27T17:00:00+00:00|30": {
+    "policy": "retrospective_revised_weather_v1",
+    "archive_commit": "51e8a63155636865eea33f66a98e884346cbcfa2",
+    "retrieved_at_utc": "2026-12-01T09:40:27.311181+00:00",
+    "archive_path": "data/raw/DK2/onshore/2026.csv",
+    "used_frame_sha256": "6306cb21ffe7eb88becfda4af8941250cfff1900213f6456d8bb9636ac575c92",
+    "original_issue_weather": false,
+    "warning": "Revised merged historical weather proxy; TSO/actual revision vintages are not certified"
+  },
+  "DK2|wind_onshore|2026-08-24T17:00:00+00:00|2280": {
+    "policy": "retrospective_revised_weather_v1",
+    "archive_commit": "51e8a63155636865eea33f66a98e884346cbcfa2",
+    "retrieved_at_utc": "2026-12-01T09:40:27.311181+00:00",
+    "archive_path": "data/raw/DK2/onshore/2026.csv",
+    "used_frame_sha256": "20943651f622aeb13fbfc1653cd09735bdf07f1dfad62fa757a67b541c218740",
+    "original_issue_weather": false,
+    "warning": "Revised merged historical weather proxy; TSO/actual revision vintages are not certified"
+  },
+  "DK2|wind_offshore|2026-11-27T17:00:00+00:00|30": {
+    "policy": "retrospective_revised_weather_v1",
+    "archive_commit": "51e8a63155636865eea33f66a98e884346cbcfa2",
+    "retrieved_at_utc": "2026-12-01T09:40:27.311181+00:00",
+    "archive_path": "data/raw/DK2/offshore/2026.csv",
+    "used_frame_sha256": "5923af04609df6e19f4a6acaad7b185424b4af7488b132dfbe4a158064f256dc",
+    "original_issue_weather": false,
+    "warning": "Revised merged historical weather proxy; TSO/actual revision vintages are not certified"
+  },
+  "DK2|wind_offshore|2026-08-24T17:00:00+00:00|2280": {
+    "policy": "retrospective_revised_weather_v1",
+    "archive_commit": "51e8a63155636865eea33f66a98e884346cbcfa2",
+    "retrieved_at_utc": "2026-12-01T09:40:27.311181+00:00",
+    "archive_path": "data/raw/DK2/offshore/2026.csv",
+    "used_frame_sha256": "cc4a2d540c709153eae3a4177e29f050420bf8805fbbfe4b12d6f44ff69a87d6",
+    "original_issue_weather": false,
+    "warning": "Revised merged historical weather proxy; TSO/actual revision vintages are not certified"
+  },
+  "ES|load|2026-11-27T17:00:00+00:00|30": {
+    "policy": "retrospective_revised_weather_v1",
+    "archive_commit": "51e8a63155636865eea33f66a98e884346cbcfa2",
+    "retrieved_at_utc": "2026-12-01T09:40:27.311181+00:00",
+    "archive_path": "data/raw/ES/load/2026.csv",
+    "used_frame_sha256": "a252162372028f6f00dd2557875b85588d6ff3b51030a09278f3f59514e5bae9",
+    "original_issue_weather": false,
+    "warning": "Revised merged historical weather proxy; TSO/actual revision vintages are not certified"
+  },
+  "ES|load|2026-08-24T17:00:00+00:00|2280": {
+    "policy": "retrospective_revised_weather_v1",
+    "archive_commit": "51e8a63155636865eea33f66a98e884346cbcfa2",
+    "retrieved_at_utc": "2026-12-01T09:40:27.311181+00:00",
+    "archive_path": "data/raw/ES/load/2026.csv",
+    "used_frame_sha256": "d882a5fcbfe06b9c07f107aa470dc7fb5a042c028ea497e9199425a5532ea29c",
+    "original_issue_weather": false,
+    "warning": "Revised merged historical weather proxy; TSO/actual revision vintages are not certified"
+  },
+  "ES|solar|2026-11-27T17:00:00+00:00|30": {
+    "policy": "retrospective_revised_weather_v1",
+    "archive_commit": "51e8a63155636865eea33f66a98e884346cbcfa2",
+    "retrieved_at_utc": "2026-12-01T09:40:27.311181+00:00",
+    "archive_path": "data/raw/ES/solar/2026.csv",
+    "used_frame_sha256": "7b8daf6ad2614333949b470e9050281307a420c623bab957202824d0f9438caf",
+    "original_issue_weather": false,
+    "warning": "Revised merged historical weather proxy; TSO/actual revision vintages are not certified"
+  },
+  "ES|solar|2026-08-24T17:00:00+00:00|2280": {
+    "policy": "retrospective_revised_weather_v1",
+    "archive_commit": "51e8a63155636865eea33f66a98e884346cbcfa2",
+    "retrieved_at_utc": "2026-12-01T09:40:27.311181+00:00",
+    "archive_path": "data/raw/ES/solar/2026.csv",
+    "used_frame_sha256": "c02d075e415bcd7843507f4469bd48b3559e2f578c9a4c3c0d5978e2ca1b6298",
+    "original_issue_weather": false,
+    "warning": "Revised merged historical weather proxy; TSO/actual revision vintages are not certified"
+  },
+  "ES|wind_onshore|2026-11-27T17:00:00+00:00|30": {
+    "policy": "retrospective_revised_weather_v1",
+    "archive_commit": "51e8a63155636865eea33f66a98e884346cbcfa2",
+    "retrieved_at_utc": "2026-12-01T09:40:27.311181+00:00",
+    "archive_path": "data/raw/ES/onshore/2026.csv",
+    "used_frame_sha256": "7fae8e2185e9806c7c90e89cdfcfa955a795bb3723e02360c1f9cec39be6909e",
+    "original_issue_weather": false,
+    "warning": "Revised merged historical weather proxy; TSO/actual revision vintages are not certified"
+  },
+  "ES|wind_onshore|2026-08-24T17:00:00+00:00|2280": {
+    "policy": "retrospective_revised_weather_v1",
+    "archive_commit": "51e8a63155636865eea33f66a98e884346cbcfa2",
+    "retrieved_at_utc": "2026-12-01T09:40:27.311181+00:00",
+    "archive_path": "data/raw/ES/onshore/2026.csv",
+    "used_frame_sha256": "41120c5c2b5bc8898084288ac4737dcc33932ac85842cb3534485f46664d78b1",
+    "original_issue_weather": false,
+    "warning": "Revised merged historical weather proxy; TSO/actual revision vintages are not certified"
+  },
+  "PT|load|2026-11-27T17:00:00+00:00|30": {
+    "policy": "retrospective_revised_weather_v1",
+    "archive_commit": "51e8a63155636865eea33f66a98e884346cbcfa2",
+    "retrieved_at_utc": "2026-12-01T09:40:27.311181+00:00",
+    "archive_path": "data/raw/PT/load/2026.csv",
+    "used_frame_sha256": "f86c4d5d5e0a646445156c5edf06b011196936e21ef43d7b3044f2726f006caa",
+    "original_issue_weather": false,
+    "warning": "Revised merged historical weather proxy; TSO/actual revision vintages are not certified"
+  },
+  "PT|load|2026-08-24T17:00:00+00:00|2280": {
+    "policy": "retrospective_revised_weather_v1",
+    "archive_commit": "51e8a63155636865eea33f66a98e884346cbcfa2",
+    "retrieved_at_utc": "2026-12-01T09:40:27.311181+00:00",
+    "archive_path": "data/raw/PT/load/2026.csv",
+    "used_frame_sha256": "0bd1e976d57d4948f3fe7f44c38504d8a8387df749e0189233dd6cd2d88a0186",
+    "original_issue_weather": false,
+    "warning": "Revised merged historical weather proxy; TSO/actual revision vintages are not certified"
+  },
+  "PT|solar|2026-11-27T17:00:00+00:00|30": {
+    "policy": "retrospective_revised_weather_v1",
+    "archive_commit": "51e8a63155636865eea33f66a98e884346cbcfa2",
+    "retrieved_at_utc": "2026-12-01T09:40:27.311181+00:00",
+    "archive_path": "data/raw/PT/solar/2026.csv",
+    "used_frame_sha256": "9c4d4a12789021cdfadc7d00d3d7c42e915de64319906311932aeb7e5c611586",
+    "original_issue_weather": false,
+    "warning": "Revised merged historical weather proxy; TSO/actual revision vintages are not certified"
+  },
+  "PT|solar|2026-08-24T17:00:00+00:00|2280": {
+    "policy": "retrospective_revised_weather_v1",
+    "archive_commit": "51e8a63155636865eea33f66a98e884346cbcfa2",
+    "retrieved_at_utc": "2026-12-01T09:40:27.311181+00:00",
+    "archive_path": "data/raw/PT/solar/2026.csv",
+    "used_frame_sha256": "70009dc4ce57cee9cd923b95d2f7e94bfde0892dd715754589b247825a695a59",
+    "original_issue_weather": false,
+    "warning": "Revised merged historical weather proxy; TSO/actual revision vintages are not certified"
+  },
+  "PT|wind_onshore|2026-11-27T17:00:00+00:00|30": {
+    "policy": "retrospective_revised_weather_v1",
+    "archive_commit": "51e8a63155636865eea33f66a98e884346cbcfa2",
+    "retrieved_at_utc": "2026-12-01T09:40:27.311181+00:00",
+    "archive_path": "data/raw/PT/onshore/2026.csv",
+    "used_frame_sha256": "d406c3cd5999c89ca9246c44687b3ba2ed4411b8e7860266caf52ba094bd1186",
+    "original_issue_weather": false,
+    "warning": "Revised merged historical weather proxy; TSO/actual revision vintages are not certified"
+  },
+  "PT|wind_onshore|2026-08-24T17:00:00+00:00|2280": {
+    "policy": "retrospective_revised_weather_v1",
+    "archive_commit": "51e8a63155636865eea33f66a98e884346cbcfa2",
+    "retrieved_at_utc": "2026-12-01T09:40:27.311181+00:00",
+    "archive_path": "data/raw/PT/onshore/2026.csv",
+    "used_frame_sha256": "9f57d1b8c16b4e641e976c08cf05dc0a07fdc39dc32630b0de9601886b15f326",
+    "original_issue_weather": false,
+    "warning": "Revised merged historical weather proxy; TSO/actual revision vintages are not certified"
+  },
+  "PT|wind_offshore|2026-11-27T17:00:00+00:00|30": {
+    "policy": "retrospective_revised_weather_v1",
+    "archive_commit": "51e8a63155636865eea33f66a98e884346cbcfa2",
+    "retrieved_at_utc": "2026-12-01T09:40:27.311181+00:00",
+    "archive_path": "data/raw/PT/offshore/2026.csv",
+    "used_frame_sha256": "d034228baffd9d9d1d09a758897761cdab929eb52749a8c267bd0a85a469e6dd",
+    "original_issue_weather": false,
+    "warning": "Revised merged historical weather proxy; TSO/actual revision vintages are not certified"
+  },
+  "PT|wind_offshore|2026-08-24T17:00:00+00:00|2280": {
+    "policy": "retrospective_revised_weather_v1",
+    "archive_commit": "51e8a63155636865eea33f66a98e884346cbcfa2",
+    "retrieved_at_utc": "2026-12-01T09:40:27.311181+00:00",
+    "archive_path": "data/raw/PT/offshore/2026.csv",
+    "used_frame_sha256": "ab13be88665e41ae690b4f249d0d29250937eea4326dd334795adc41690b63d8",
+    "original_issue_weather": false,
+    "warning": "Revised merged historical weather proxy; TSO/actual revision vintages are not certified"
+  }
+}
