@@ -342,6 +342,9 @@ def conformal_forecast_chart(frame: pd.DataFrame, levels=(80, 95), title='Confor
                                 line=dict(color='#d97706' if is_reconstruction else '#2563eb', width=2,
                                           dash='dash' if is_reconstruction else 'solid'), connectgaps=False,
                                 hovertemplate='%{y:,.1f} MW<extra>'+label+'</extra>'))
+    # Actual measurements stay continuous when only forecast provenance changes.
+    actual_segments = plot.timestamp.diff().gt(pd.Timedelta(hours=1.5)).cumsum()
+    for index, (_, part) in enumerate(plot.groupby(actual_segments, sort=False)):
         fig.add_trace(go.Scatter(x=part.delivery_time_brussels, y=part.actual_mw, mode='lines',
                                 name='Actual', legendgroup='actual', showlegend=index == 0,
                                 line=dict(color='#111827', width=1.7), connectgaps=False,

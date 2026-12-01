@@ -61,6 +61,7 @@ def test_retrospective_plot_has_distinct_forecast_trace():
     repair=[trace for trace in fig.data if trace.name=='Forecast (retrospective)']
     assert repair and all(trace.line.dash=='dash' for trace in repair)
     assert any(trace.name=='Forecast' and trace.line.dash=='solid' for trace in fig.data)
+    assert len([trace for trace in fig.data if trace.name=='Actual']) == 1
 
 
 def test_reconstruction_weather_is_explicit_and_checks_full_grid():
