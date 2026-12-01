@@ -9,6 +9,7 @@ from rt_forecast_dashboard.storage import ForecastStore
 from rt_forecast_dashboard.ui.analytics import (
     MODEL_FAMILY_ORDER,
     filter_last_n_days,
+    missing_forecast_periods,
     online_rmae_leaderboard,
     online_win_rate_by_zone,
     valid_online_forecasts,
@@ -309,6 +310,15 @@ def _render_conformal_section(target: str, zone: str, current: pd.DataFrame) -> 
                 if part.empty:
                     st.info(f"{labels[model]}: no forecast rows in this window.")
                     continue
+                gaps = missing_forecast_periods(part)
+                if gaps:
+                    descriptions = []
+                    for start, end, hours in gaps:
+                        local_start = start.tz_convert("Europe/Brussels").strftime("%d %b %H:%M %Z")
+                        local_end = end.tz_convert("Europe/Brussels").strftime("%d %b %H:%M %Z")
+                        descriptions.append(f"{local_start} to {local_end} ({hours} hours; end excluded)")
+                    st.warning("Stored forecasts are missing: " + "; ".join(descriptions)
+                               + ". Actual generation may still be available. The forecast curve and intervals remain blank in these periods.")
                 st.plotly_chart(conformal_forecast_chart(_extend_plot_actuals(part, target, zone), levels, labels[model]), width="stretch",
                                 key=f"{target}_{zone}_{model}_conformal")
                 missing = part[f"lower_{min(levels)}"].isna().sum()
