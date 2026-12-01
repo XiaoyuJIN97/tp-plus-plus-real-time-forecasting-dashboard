@@ -263,7 +263,6 @@ def _render_target_section(target: str, prepared: pd.DataFrame | None, countries
                     horizontal=True,key=f'{target}_{selected_zone}_forecast_view',label_visibility='collapsed')
     if view == 'Point forecasts':
         if "source" in current and current.source.eq("retrospective_weather_reconstruction").any():
-            st.info("Retrospective reconstruction fills missing runs using revised historical weather. These rows are excluded from online leaderboards.")
             current.loc[current.source.eq("retrospective_weather_reconstruction"), 'model_label'] += ' (retrospective)'
         st.plotly_chart(
             deterministic_forecast_chart(_extend_plot_actuals(current, target, selected_zone), f"{_target_label(target)} forecast visualization and analysis"),
@@ -328,8 +327,6 @@ def _render_conformal_section(target: str, zone: str, current: pd.DataFrame) -> 
                 if part.empty:
                     st.info(f"{labels[model]}: no forecast rows in this window.")
                     continue
-                if 'source' in part and part.source.eq("retrospective_weather_reconstruction").any():
-                    st.info("Dashed orange: retrospective reconstruction using revised historical weather. Not an original online forecast; excluded from online leaderboards. Bands use prior original-history errors and are indicative for the reconstruction.")
                 gaps = missing_forecast_periods(part)
                 if gaps:
                     descriptions = []

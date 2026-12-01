@@ -6,6 +6,6 @@ It runs the registered models on revised historical weather in the Open-Meteo me
 
 Original predictions take precedence. Outputs are saved under `data/reconstruction/`, with original weather archive commit and hashes of the input frames. Model predictions are recomputed, not interpolated across the gap. The ensemble uses the existing configured method with prior original forecast history; reconstructed errors cannot train its weights.
 
-Display artifacts are `data/dashboard/retrospective_forecasts.parquet`, `retrospective_conformal.parquet`, and `retrospective_status.json`. Probabilistic plots show a dashed orange forecast and an explicit retrospective notice. Bands use the existing rolling calibration from prior completed original history only; they are indicative when historical weather proxies replace issue-time weather.
+Display artifacts are `data/dashboard/retrospective_forecasts.parquet`, `retrospective_conformal.parquet`, and `retrospective_status.json`. Probabilistic plots retain the dashed orange forecast and retrospective legend label, without explanatory notice banners. Bands use the existing rolling calibration from prior completed original history only; they are indicative when historical weather proxies replace issue-time weather.
 
 Original forecast CSVs and genuine online forecast/calibration/leaderboard artifacts are not overwritten. Reconstruction rows are excluded by default from `valid_online_forecasts`; only the plot loaders explicitly include them. Regular artifact builds refresh the retrospective display observations separately.
