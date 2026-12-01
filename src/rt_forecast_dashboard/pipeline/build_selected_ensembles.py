@@ -194,6 +194,10 @@ def build_selected_ensembles(
     registry = model_registry() if model_registry_override is None else model_registry_override
     model_columns = _model_columns(registry)
     panel = _forecast_panel(forecasts, actuals, model_columns)
+    # Reconstructed errors must not train production or later reconstructed weights.
+    excluded_training = set(map(tuple, forecasts.loc[
+        forecasts.source.eq("retrospective_weather_reconstruction"),
+        ["zone", "target", "run_date"]].drop_duplicates().to_numpy())) if "source" in forecasts else set()
     prepared_cache: dict[tuple, list[pd.DataFrame]] = {}
     forecast_runs = {
         key: frame for key, frame in forecasts.groupby(["run_date", "zone", "target"])
@@ -253,7 +257,8 @@ def build_selected_ensembles(
                     if cache_key not in prepared_cache:
                         prepared_cache[cache_key] = [
                             prepared for _, prior in series.groupby("run_date", sort=True)
-                            if not (prepared := _complete_run(prior, components + ["actual_mw"])).empty
+                            if (zone, target, str(prior["run_date"].iloc[0])) not in excluded_training
+                            and not (prepared := _complete_run(prior, components + ["actual_mw"])).empty
                         ]
                     # Run-date ordering alone does not prove delivery outcomes have finished.
                     origin = current["timestamp"].min()

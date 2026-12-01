@@ -87,7 +87,10 @@ def _data_version(store: ForecastStore) -> tuple[int, int]:
     if not path.exists():
         return (0, 0)
     stat = path.stat()
-    return (stat.st_mtime_ns, stat.st_size)
+    repair = store.dashboard_dir()/"retrospective_forecasts.parquet"
+    repair_stat = repair.stat() if repair.exists() else None
+    return (max(stat.st_mtime_ns, repair_stat.st_mtime_ns if repair_stat else 0),
+            stat.st_size + (repair_stat.st_size if repair_stat else 0))
 
 
 @st.cache_data(max_entries=1, show_spinner=False)
@@ -186,7 +189,12 @@ def _prepared_forecast_series(version: tuple, target: str, zone: str) -> pd.Data
     columns = ['run_date','zone','target','model','model_label','timestamp','forecast_mw',
                'actual_mw','source','context_hours','context_end']
     frame = pd.read_parquet(path,columns=columns,filters=[('target','=',target),('zone','=',zone)])
-    return valid_online_forecasts(frame[~frame.model.isin(HIDDEN_MODEL_KEYS)])
+    repair = ForecastStore().dashboard_dir()/"retrospective_forecasts.parquet"
+    if repair.exists():
+        from rt_forecast_dashboard.retrospective import fill_display_gaps
+        extra = pd.read_parquet(repair,columns=columns,filters=[('target','=',target),('zone','=',zone)])
+        frame = fill_display_gaps(frame, extra)
+    return valid_online_forecasts(frame[~frame.model.isin(HIDDEN_MODEL_KEYS)], include_reconstructions=True)
 
 
 @st.cache_data(max_entries=1, show_spinner=False)
@@ -254,6 +262,9 @@ def _render_target_section(target: str, prepared: pd.DataFrame | None, countries
     view = st.radio('Forecast view',['Point forecasts','Probabilistic forecasts'],
                     horizontal=True,key=f'{target}_{selected_zone}_forecast_view',label_visibility='collapsed')
     if view == 'Point forecasts':
+        if "source" in current and current.source.eq("retrospective_weather_reconstruction").any():
+            st.info("Retrospective reconstruction fills missing runs using revised historical weather. These rows are excluded from online leaderboards.")
+            current.loc[current.source.eq("retrospective_weather_reconstruction"), 'model_label'] += ' (retrospective)'
         st.plotly_chart(
             deterministic_forecast_chart(_extend_plot_actuals(current, target, selected_zone), f"{_target_label(target)} forecast visualization and analysis"),
             width="stretch",
@@ -271,7 +282,14 @@ def _conformal_series(version: tuple, target: str, zone: str, models: tuple = ()
             filters.append(('model','in',list(models)))
         columns = ['zone','target','model','model_label','run_date','timestamp',
                    'forecast_mw','actual_mw','lower_80','upper_80']
-        return pd.read_parquet(path,columns=columns,filters=filters)
+        frame = pd.read_parquet(path,columns=columns,filters=filters)
+        repair = ForecastStore().dashboard_dir()/"retrospective_conformal.parquet"
+        if repair.exists():
+            from rt_forecast_dashboard.retrospective import fill_display_gaps
+            frame['source'] = 'original'
+            extra = pd.read_parquet(repair,columns=columns+['source'],filters=filters)
+            frame = fill_display_gaps(frame, extra)
+        return frame
     # Calibration must see the full history, before the plotting window is cut.
     selected = _prepared_forecast_series(version[:2],target,zone)
     if models:
@@ -310,6 +328,8 @@ def _render_conformal_section(target: str, zone: str, current: pd.DataFrame) -> 
                 if part.empty:
                     st.info(f"{labels[model]}: no forecast rows in this window.")
                     continue
+                if 'source' in part and part.source.eq("retrospective_weather_reconstruction").any():
+                    st.info("Dashed orange: retrospective reconstruction using revised historical weather. Not an original online forecast; excluded from online leaderboards. Bands use prior original-history errors and are indicative for the reconstruction.")
                 gaps = missing_forecast_periods(part)
                 if gaps:
                     descriptions = []
