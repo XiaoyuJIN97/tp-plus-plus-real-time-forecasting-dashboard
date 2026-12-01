@@ -545,3 +545,23 @@ def filter_last_n_days(frame: pd.DataFrame, n_days: int) -> pd.DataFrame:
     end = frame["timestamp"].max()
     start = end - pd.Timedelta(days=n_days)
     return frame[frame["timestamp"].between(start, end)].copy()
+
+
+def missing_forecast_periods(frame: pd.DataFrame) -> list[tuple[pd.Timestamp, pd.Timestamp, int]]:
+    """Internal missing hours for one hourly series; ends are exclusive.
+
+    Observation-only rows do not prove forecast availability. UTC avoids
+    treating the repeated or skipped Brussels hour at DST as an outage.
+    """
+    if frame.empty:
+        return []
+    timestamps = pd.to_datetime(frame["timestamp"], utc=True, errors="coerce")
+    available = pd.to_numeric(frame["forecast_mw"], errors="coerce")
+    times = pd.DatetimeIndex(timestamps[np.isfinite(available)]).dropna().unique().sort_values()
+    periods = []
+    for previous, following in zip(times[:-1], times[1:]):
+        start = previous + pd.Timedelta(hours=1)
+        if following > start:
+            hours = len(pd.date_range(start, following, freq="h", inclusive="left"))
+            periods.append((start, following, hours))
+    return periods
