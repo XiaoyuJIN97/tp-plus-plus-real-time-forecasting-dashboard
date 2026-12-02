@@ -1,2 +1,2 @@
 checked_at,run_date,rows,seconds,status,message
-2026-12-02T14:26:21+00:00,2026-12-01,1620,575.141,complete,complete 54 groups; cutoff-to-cutoff hourly windows
+2026-12-02T14:33:13+00:00,2026-12-01,0,0.604,skipped_complete,complete 108 groups; cutoff-to-cutoff hourly windows
