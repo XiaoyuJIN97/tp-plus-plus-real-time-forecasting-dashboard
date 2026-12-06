@@ -1,2 +1,2 @@
 checked_at,run_date,rows,seconds,status,message
-2026-12-05T23:33:09+00:00,2026-12-05,0,203.202,incomplete,"incomplete groups (4): DK1/load/t0_gamma_online=0, DK1/load/timestral_online=0, DK2/load/t0_gamma_online=0, DK2/load/timestral_online=0"
+2026-12-06T00:29:57+00:00,2026-12-05,240,54.678,complete,complete 108 groups; cutoff-to-cutoff hourly windows
