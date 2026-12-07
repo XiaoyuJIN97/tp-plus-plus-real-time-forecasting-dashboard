@@ -350,7 +350,8 @@ jobs:
             --retention-days 90 \
             --actuals external/entsoe-realtime-data/data/dashboard/actuals_recent.parquet
           git add data/forecasts data/dashboard
-          scripts/commit_dashboard_data.sh "Update compact dashboard artifact" data/forecasts data/dashboard
+          python scripts/update_dashboard_revision.py
+          scripts/commit_dashboard_data.sh "Update compact dashboard artifact" data/forecasts data/dashboard app.py
 
       - name: Fail visibly when the published latest run is incomplete
         if: steps.brussels_window.outputs.should_run == 'true'

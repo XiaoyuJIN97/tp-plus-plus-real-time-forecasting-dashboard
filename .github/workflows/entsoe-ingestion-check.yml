@@ -6,6 +6,8 @@ on:
       - 'src/rt_forecast_dashboard/data/energinet_solar_recovery.py'
       - 'tests/test_energinet_solar_recovery.py'
       - 'tests/test_entsoe_response_normalization.py'
+      - 'tests/test_actual_context_recovery.py'
+      - 'src/rt_forecast_dashboard/context_quality.py'
       - 'requirements-forecast.txt'
       - 'scripts/recover_missing_offshore.py'
       - '.github/workflows/recover-offshore.yml'
@@ -23,4 +25,4 @@ jobs:
         with:
           python-version: '3.11'
       - run: pip install pytest 'pandas==${{ matrix.pandas }}' entsoe-py==0.8.1 python-dotenv pyyaml
-      - run: PYTHONPATH=src pytest tests/test_entsoe_response_normalization.py tests/test_energinet_solar_recovery.py -q
+      - run: PYTHONPATH=src pytest tests/test_entsoe_response_normalization.py tests/test_energinet_solar_recovery.py tests/test_actual_context_recovery.py tests/test_context_quality.py -q

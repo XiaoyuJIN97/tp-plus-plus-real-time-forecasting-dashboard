@@ -34,3 +34,16 @@ def test_publication_refuses_missing_snapshot_or_missing_reload_marker(tmp_path)
     with pytest.raises(ValueError, match='exactly one'):
         update_revision(app, tmp_path)
     assert app.read_text() == 'print("app")\n'
+
+
+def test_daily_publication_signals_reload_before_committing_snapshot():
+    import yaml
+    root = Path(__file__).resolve().parents[1]
+    workflow = yaml.safe_load((root / '.github/workflows/daily-forecast.yml').read_text())
+    step = next(s for s in workflow['jobs']['forecast']['steps']
+                if s.get('name') == 'Build selected ensembles and compact dashboard artifacts')
+    commands = step['run']
+    marker = commands.index('python scripts/update_dashboard_revision.py')
+    publish = commands.index('scripts/commit_dashboard_data.sh')
+    assert marker < publish
+    assert 'app.py' in commands[publish:].splitlines()[0].split()
