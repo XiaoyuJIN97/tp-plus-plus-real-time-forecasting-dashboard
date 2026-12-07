@@ -1,4 +1,4 @@
-"""Streamlit entry point. UI revision: 2026-11-03, dedicated probabilistic leaderboard."""
+"""Streamlit entry point. UI revision: 2026-12-07, daily snapshot publication recovery."""
 # Published dashboard data: 6822f5cb90b279295638de4bc18b0a5c6ea09815cf6987d095cfff4371212817
 
 from pathlib import Path
