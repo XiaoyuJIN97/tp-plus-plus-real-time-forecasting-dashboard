@@ -148,29 +148,32 @@ class EntsoeForecastClient:
                 actual_archive,zone=zone,target=target,start=start,end=end,
                 cache_path=ForecastStore().data_dir/'context_recovery/dk_generation.parquet')
         forecast_archive = self.archive.fetch_forecast(zone=zone, target=target, start=start, end=end)
-        if len(actual_archive) >= context_hours and len(forecast_archive) >= context_hours:
-            frame = actual_archive.merge(forecast_archive, on="timestamp", how="outer").sort_values("timestamp")
-            frame = frame[["timestamp", "actual_mw", "tso_forecast_mw"]].tail(context_hours)
-            expected_last = end - pd.Timedelta(hours=1)
-            if len(frame) >= context_hours and pd.to_datetime(frame["timestamp"], utc=True).max() >= expected_last:
-                return frame
-            if len(frame) >= context_hours:
-                return frame
-        stored_context = self._stored_actual_context(zone=zone, target=target, start=start, end=end)
-        if not stored_context.empty:
-            context_parts = []
-            if not actual_archive.empty and not forecast_archive.empty:
-                context_parts.append(actual_archive.merge(forecast_archive, on="timestamp", how="outer"))
-            context_parts.append(stored_context)
-            frame = pd.concat(context_parts, ignore_index=True)
-            frame["timestamp"] = pd.to_datetime(frame["timestamp"], utc=True)
-            for column in ["actual_mw", "tso_forecast_mw"]:
-                frame[column] = pd.to_numeric(frame[column], errors="coerce")
-            frame = frame.dropna(subset=["actual_mw"])
-            frame = frame.sort_values("timestamp").drop_duplicates("timestamp", keep="last")
-            frame = frame[frame["timestamp"].between(start, end, inclusive="left")]
-            if len(frame) >= context_hours:
-                return frame[["timestamp", "actual_mw", "tso_forecast_mw"]].tail(context_hours)
+        # Row counts are not evidence of a complete hourly context: an archive
+        # can contain enough rows overall while omitting internal delivery hours.
+        expected = pd.date_range(end - pd.Timedelta(hours=context_hours), end,
+                                 freq="h", inclusive="left")
+        frame = actual_archive.merge(forecast_archive, on="timestamp", how="outer")
+        frame["timestamp"] = pd.to_datetime(frame["timestamp"], utc=True)
+        frame = frame.drop_duplicates("timestamp", keep="last").set_index("timestamp")
+        columns = ["actual_mw", "tso_forecast_mw"]
+        frame = frame.reindex(columns=columns).apply(pd.to_numeric, errors="coerce")
+        complete = frame.reindex(expected).notna().all().all()
+        if not complete:
+            stored = self._stored_actual_context(zone=zone, target=target, start=start, end=end)
+            if not stored.empty:
+                stored = stored.copy()
+                stored["timestamp"] = pd.to_datetime(stored["timestamp"], utc=True)
+                stored = stored.drop_duplicates("timestamp", keep="last").set_index("timestamp")
+                stored = stored.reindex(columns=columns).apply(pd.to_numeric, errors="coerce")
+                # Saved realized observations fill gaps only. Preserve every
+                # finite archive value, including the latest TSO revisions.
+                frame = frame.combine_first(stored)
+        frame = frame.loc[(frame.index >= start) & (frame.index < end)].sort_index()
+        # Return the fixed delivery grid rather than shifting to earlier hours
+        # to hide missing recent data. repair_context retains its 48-hour limit
+        # and the existing direct-API fallback handles larger unresolved gaps.
+        if frame.reindex(expected)["actual_mw"].notna().any():
+            return frame.reindex(expected).rename_axis("timestamp").reset_index()
         if self.demo_mode:
             return demo_context_frame(run_date, zone, target, context_hours)[["timestamp", "actual_mw", "tso_forecast_mw"]]
         if not self.api_key:
