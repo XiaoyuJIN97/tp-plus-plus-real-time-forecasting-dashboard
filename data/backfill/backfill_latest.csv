@@ -1,2 +1,2 @@
 checked_at,run_date,rows,seconds,status,message
-2026-12-07T02:00:35+00:00,2026-12-06,0,0.236,skipped_complete,complete 54 groups; cutoff-to-cutoff hourly windows
+2026-12-08T05:28:45+00:00,2026-12-07,3000,316.468,incomplete,"incomplete groups (8): DK1/load/chronos2_online=0, DK1/load/persistence=0, DK1/load/ridge_3mo_context=0, DK1/load/tso_reference=0, DK2/load/chronos2_online=0, DK2/load/persistence=0, DK2/load/ridge_3mo_context=0, DK2/load/tso_reference=0"
