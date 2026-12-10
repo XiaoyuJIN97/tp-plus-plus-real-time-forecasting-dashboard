@@ -1,2 +1,2 @@
 checked_at,run_date,rows,seconds,status,message
-2026-12-10T06:38:28+00:00,2026-12-09,660,364.371,incomplete,"incomplete groups (5): DE/solar/timesfm3_online=0, DE/wind_offshore/timesfm3_online=0, DE/wind_onshore/timesfm3_online=0, DK1/load/timesfm3_online=0, DK2/load/timesfm3_online=0"
+2026-12-10T06:46:44+00:00,2026-12-09,1320,462.774,incomplete,"incomplete groups (10): DE/solar/t0_gamma_online=0, DE/solar/timestral_online=0, DE/wind_offshore/t0_gamma_online=0, DE/wind_offshore/timestral_online=0, DE/wind_onshore/t0_gamma_online=0, DE/wind_onshore/timestral_online=0, DK1/load/t0_gamma_online=0, DK1/load/timestral_online=0, DK2/load/t0_gamma_online=0, DK2/load/timestral_online=0"
