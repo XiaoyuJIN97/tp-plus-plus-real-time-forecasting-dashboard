@@ -1108,7 +1108,7 @@ logged_at,run_date,zone,target,stage,message,context,status
 2026-12-10T09:12:07+00:00,2026-12-09,DE,wind_offshore,data_or_features,Incomplete ENTSO-E TSO forecast horizon for DE wind_offshore: 0/30 hourly rows.,{},open
 2026-12-10T09:14:11+00:00,2026-12-09,DK1,load,data_or_features,context has 70 missing actual hours; maximum automatic imputation is 48,{},open
 2026-12-10T09:16:54+00:00,2026-12-09,DK2,load,data_or_features,context has 70 missing actual hours; maximum automatic imputation is 48,{},open
-2026-12-11T09:34:48+00:00,2026-12-10,DE,solar,data_or_features,Incomplete ENTSO-E TSO forecast horizon for DE solar: 0/30 hourly rows.,{},open
-2026-12-11T09:34:59+00:00,2026-12-10,DE,wind_onshore,data_or_features,Incomplete ENTSO-E TSO forecast horizon for DE wind_onshore: 0/30 hourly rows.,{},open
-2026-12-11T09:37:14+00:00,2026-12-10,DK1,load,data_or_features,context has 65 missing actual hours; maximum automatic imputation is 48,{},open
-2026-12-11T09:39:11+00:00,2026-12-10,DK2,load,data_or_features,context has 65 missing actual hours; maximum automatic imputation is 48,{},open
+2026-12-11T09:52:05+00:00,2026-12-10,DE,solar,data_or_features,Incomplete ENTSO-E TSO forecast horizon for DE solar: 0/30 hourly rows.,{},open
+2026-12-11T09:52:25+00:00,2026-12-10,DE,wind_onshore,data_or_features,Incomplete ENTSO-E TSO forecast horizon for DE wind_onshore: 0/30 hourly rows.,{},open
+2026-12-11T09:54:37+00:00,2026-12-10,DK1,load,data_or_features,context has 65 missing actual hours; maximum automatic imputation is 48,{},open
+2026-12-11T09:56:46+00:00,2026-12-10,DK2,load,data_or_features,context has 65 missing actual hours; maximum automatic imputation is 48,{},open
