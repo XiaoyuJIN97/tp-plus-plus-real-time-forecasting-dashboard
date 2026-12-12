@@ -1,2 +1,2 @@
 checked_at,run_date,rows,seconds,status,message
-2026-12-12T10:02:25+00:00,2026-12-11,0,218.539,incomplete,"incomplete groups (4): DE/solar/timesfm3_online=0, DE/wind_onshore/timesfm3_online=0, DK1/load/timesfm3_online=0, DK2/load/timesfm3_online=0"
+2026-12-12T10:08:14+00:00,2026-12-11,0,325.924,incomplete,"incomplete groups (8): DE/solar/t0_gamma_online=0, DE/solar/timestral_online=0, DE/wind_onshore/t0_gamma_online=0, DE/wind_onshore/timestral_online=0, DK1/load/t0_gamma_online=0, DK1/load/timestral_online=0, DK2/load/t0_gamma_online=0, DK2/load/timestral_online=0"

@@ -1112,7 +1112,7 @@ logged_at,run_date,zone,target,stage,message,context,status
 2026-12-11T10:41:41+00:00,2026-12-10,DE,wind_onshore,data_or_features,Incomplete ENTSO-E TSO forecast horizon for DE wind_onshore: 0/30 hourly rows.,{},open
 2026-12-11T10:43:54+00:00,2026-12-10,DK1,load,data_or_features,context has 65 missing actual hours; maximum automatic imputation is 48,{},open
 2026-12-11T10:46:10+00:00,2026-12-10,DK2,load,data_or_features,context has 65 missing actual hours; maximum automatic imputation is 48,{},open
-2026-12-12T09:58:56+00:00,2026-12-11,DE,solar,data_or_features,Incomplete ENTSO-E TSO forecast horizon for DE solar: 0/30 hourly rows.,{},open
-2026-12-12T09:59:09+00:00,2026-12-11,DE,wind_onshore,data_or_features,Incomplete ENTSO-E TSO forecast horizon for DE wind_onshore: 0/30 hourly rows.,{},open
-2026-12-12T10:00:27+00:00,2026-12-11,DK1,load,data_or_features,599 Server Error: Unknown for url: https://web-api.tp.entsoe.eu/api?documentType=A65&processType=A01&outBiddingZone_Domain=10YDK-1--------W&securityToken=6a20f3fc-7226-4f1b-8715-968f741b036c&periodStart=202610071700&periodEnd=202611071700,{},open
-2026-12-12T10:02:25+00:00,2026-12-11,DK2,load,data_or_features,599 Server Error: Unknown for url: https://web-api.tp.entsoe.eu/api?documentType=A65&processType=A01&outBiddingZone_Domain=10YDK-2--------M&securityToken=6a20f3fc-7226-4f1b-8715-968f741b036c&periodStart=202610071700&periodEnd=202611071700,{},open
+2026-12-12T10:03:04+00:00,2026-12-11,DE,solar,data_or_features,Incomplete ENTSO-E TSO forecast horizon for DE solar: 0/30 hourly rows.,{},open
+2026-12-12T10:03:21+00:00,2026-12-11,DE,wind_onshore,data_or_features,Incomplete ENTSO-E TSO forecast horizon for DE wind_onshore: 0/30 hourly rows.,{},open
+2026-12-12T10:05:41+00:00,2026-12-11,DK1,load,data_or_features,context has 76 missing actual hours; maximum automatic imputation is 48,{},open
+2026-12-12T10:08:14+00:00,2026-12-11,DK2,load,data_or_features,context has 76 missing actual hours; maximum automatic imputation is 48,{},open
