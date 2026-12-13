@@ -1,7 +1,7 @@
 {
   "incomplete_horizon_groups": 124,
   "forecast_window": "next_day_midnight_v1",
-  "generated_at_utc": "2026-12-13T07:59:52.482481+00:00",
+  "generated_at_utc": "2026-12-13T08:16:39.412335+00:00",
   "retention_days": 90,
   "first_run_date": "2026-09-14",
   "latest_run_date": "2026-12-12",
