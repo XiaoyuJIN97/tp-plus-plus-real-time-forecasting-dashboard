@@ -1118,5 +1118,5 @@ logged_at,run_date,zone,target,stage,message,context,status
 2026-12-12T10:56:16+00:00,2026-12-11,DK2,load,data_or_features,context has 76 missing actual hours; maximum automatic imputation is 48,{},open
 2026-12-13T08:59:17+00:00,2026-12-12,DK1,load,data_or_features,context has 61 missing actual hours; maximum automatic imputation is 48,{},open
 2026-12-13T09:00:50+00:00,2026-12-12,DK2,load,data_or_features,context has 61 missing actual hours; maximum automatic imputation is 48,{},open
-2026-12-14T07:20:25+00:00,2026-12-13,DK1,load,data_or_features,context has 63 missing actual hours; maximum automatic imputation is 48,{},open
-2026-12-14T07:22:29+00:00,2026-12-13,DK2,load,data_or_features,context has 63 missing actual hours; maximum automatic imputation is 48,{},open
+2026-12-14T08:14:03+00:00,2026-12-13,DK1,load,data_or_features,context has 63 missing actual hours; maximum automatic imputation is 48,{},open
+2026-12-14T08:16:20+00:00,2026-12-13,DK2,load,data_or_features,context has 63 missing actual hours; maximum automatic imputation is 48,{},open
