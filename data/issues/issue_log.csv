@@ -1124,5 +1124,5 @@ logged_at,run_date,zone,target,stage,message,context,status
 2026-12-15T15:00:23+00:00,2026-12-14,DK2,load,data_or_features,599 Server Error: Unknown for url: https://web-api.tp.entsoe.eu/api?documentType=A65&processType=A16&outBiddingZone_Domain=10YDK-2--------M&out_Domain=10YDK-2--------M&securityToken=6a20f3fc-7226-4f1b-8715-968f741b036c&periodStart=202609101700&periodEnd=202610101700,{},open
 2026-12-16T09:30:43+00:00,2026-12-15,DK1,load,data_or_features,599 Server Error: Unknown for url: https://web-api.tp.entsoe.eu/api?documentType=A65&processType=A16&outBiddingZone_Domain=10YDK-1--------W&out_Domain=10YDK-1--------W&securityToken=6a20f3fc-7226-4f1b-8715-968f741b036c&periodStart=202612111700&periodEnd=202612151700,{},open
 2026-12-16T09:33:25+00:00,2026-12-15,DK2,load,data_or_features,context has 63 missing actual hours; maximum automatic imputation is 48,{},open
-2026-12-17T00:40:01+00:00,2026-12-16,DK1,load,data_or_features,context has 69 missing actual hours; maximum automatic imputation is 48,{},open
-2026-12-17T00:41:20+00:00,2026-12-16,DK2,load,data_or_features,context has 68 missing actual hours; maximum automatic imputation is 48,{},open
+2026-12-17T01:04:21+00:00,2026-12-16,DK1,load,data_or_features,context has 67 missing actual hours; maximum automatic imputation is 48,{},open
+2026-12-17T01:05:49+00:00,2026-12-16,DK2,load,data_or_features,context has 66 missing actual hours; maximum automatic imputation is 48,{},open
