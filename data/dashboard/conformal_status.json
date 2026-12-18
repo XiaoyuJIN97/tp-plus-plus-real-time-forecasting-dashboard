@@ -6,9 +6,9 @@
     "coverage_pct"
   ],
   "forecast_window": "next_day_midnight_v1",
-  "generated_at_utc": "2026-12-18T17:55:33.031177+00:00",
-  "rows": 510806,
-  "calibrated_rows": 374726,
+  "generated_at_utc": "2026-12-18T21:14:33.037891+00:00",
+  "rows": 510326,
+  "calibrated_rows": 374246,
   "levels": [
     0.8,
     0.9,
