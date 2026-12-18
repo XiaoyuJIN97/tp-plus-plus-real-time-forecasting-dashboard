@@ -1128,5 +1128,5 @@ logged_at,run_date,zone,target,stage,message,context,status
 2026-12-17T01:41:11+00:00,2026-12-16,DK2,load,data_or_features,context has 66 missing actual hours; maximum automatic imputation is 48,{},open
 2026-12-17T23:51:26+00:00,2026-12-17,DK1,load,data_or_features,context has 73 missing actual hours; maximum automatic imputation is 48,{},open
 2026-12-17T23:52:27+00:00,2026-12-17,DK2,load,data_or_features,context has 72 missing actual hours; maximum automatic imputation is 48,{},open
-2026-12-18T22:25:59+00:00,2026-12-18,DK1,load,data_or_features,context has 79 missing actual hours; maximum automatic imputation is 48,{},open
-2026-12-18T22:28:41+00:00,2026-12-18,DK2,load,data_or_features,context has 78 missing actual hours; maximum automatic imputation is 48,{},open
+2026-12-18T22:30:28+00:00,2026-12-18,DK1,load,data_or_features,599 Server Error: Unknown for url: https://web-api.tp.entsoe.eu/api?documentType=A65&processType=A01&outBiddingZone_Domain=10YDK-1--------W&securityToken=6a20f3fc-7226-4f1b-8715-968f741b036c&periodStart=202610141700&periodEnd=202611141700,{},open
+2026-12-18T22:30:34+00:00,2026-12-18,DK2,load,data_or_features,599 Server Error: Unknown for url: https://web-api.tp.entsoe.eu/api?documentType=A65&processType=A16&outBiddingZone_Domain=10YDK-2--------M&out_Domain=10YDK-2--------M&securityToken=6a20f3fc-7226-4f1b-8715-968f741b036c&periodStart=202609141700&periodEnd=202610141700,{},open
