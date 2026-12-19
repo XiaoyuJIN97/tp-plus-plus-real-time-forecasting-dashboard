@@ -1,2 +1,2 @@
 checked_at,run_date,rows,seconds,status,message
-2026-12-19T20:09:25+00:00,2026-12-19,750,286.414,incomplete,"incomplete groups (2): DK1/load/timesfm3_online=0, DK2/load/timesfm3_online=0"
+2026-12-19T20:16:30+00:00,2026-12-19,1500,393.328,incomplete,"incomplete groups (4): DK1/load/t0_gamma_online=0, DK1/load/timestral_online=0, DK2/load/t0_gamma_online=0, DK2/load/timestral_online=0"
