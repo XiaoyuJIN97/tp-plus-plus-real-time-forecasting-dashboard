@@ -1,5 +1,5 @@
 """Streamlit entry point. UI revision: 2026-12-07, daily snapshot publication recovery."""
-# Published dashboard data: 39fef4697cfe46f8992b429068207f1620c846a2d8ed9bd2f8f19fd2030b2a6f
+# Published dashboard data: 5788358542d9165f7a9d215e07ec8e0f24607cdaecaef47cf7350bbcdc5fb5bb
 
 from pathlib import Path
 import sys
