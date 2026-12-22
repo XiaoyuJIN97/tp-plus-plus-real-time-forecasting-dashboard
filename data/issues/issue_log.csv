@@ -1134,5 +1134,5 @@ logged_at,run_date,zone,target,stage,message,context,status
 2026-12-19T23:33:26+00:00,2026-12-19,DK2,load,data_or_features,context has 75 missing actual hours; maximum automatic imputation is 48,{},open
 2026-12-21T00:07:13+00:00,2026-12-20,DK1,load,data_or_features,context has 71 missing actual hours; maximum automatic imputation is 48,{},open
 2026-12-21T00:10:30+00:00,2026-12-20,DK2,load,data_or_features,context has 67 missing actual hours; maximum automatic imputation is 48,{},open
-2026-12-22T02:27:32+00:00,2026-12-21,DK1,load,data_or_features,context has 72 missing actual hours; maximum automatic imputation is 48,{},open
-2026-12-22T02:29:38+00:00,2026-12-21,DK2,load,data_or_features,context has 71 missing actual hours; maximum automatic imputation is 48,{},open
+2026-12-22T02:30:32+00:00,2026-12-21,DK1,load,data_or_features,599 Server Error: Unknown for url: https://web-api.tp.entsoe.eu/api?documentType=A65&processType=A16&outBiddingZone_Domain=10YDK-1--------W&out_Domain=10YDK-1--------W&securityToken=6a20f3fc-7226-4f1b-8715-968f741b036c&periodStart=202610171700&periodEnd=202611171700,{},open
+2026-12-22T02:33:00+00:00,2026-12-21,DK2,load,data_or_features,context has 71 missing actual hours; maximum automatic imputation is 48,{},open
