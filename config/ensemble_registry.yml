@@ -55,7 +55,7 @@ selections:
       include_tso: true
     wind_offshore:
       method: constrained_learned
-      include_tso: true
+      include_tso: false
   DK1:
     load:
       method: constrained_learned
