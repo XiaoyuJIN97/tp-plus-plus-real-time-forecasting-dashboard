@@ -1141,8 +1141,8 @@ logged_at,run_date,zone,target,stage,message,context,status
 2026-12-23T00:59:36+00:00,2026-12-22,PT,solar,data_or_features,Incomplete ENTSO-E TSO forecast horizon for PT solar: 0/30 hourly rows.,{},open
 2026-12-23T00:59:55+00:00,2026-12-22,PT,wind_onshore,data_or_features,Incomplete ENTSO-E TSO forecast horizon for PT wind_onshore: 0/30 hourly rows.,{},open
 2026-12-23T01:00:18+00:00,2026-12-22,PT,wind_offshore,data_or_features,Incomplete ENTSO-E TSO forecast horizon for PT wind_offshore: 0/30 hourly rows.,{},open
-2026-12-24T00:40:03+00:00,2026-12-23,DK1,load,data_or_features,599 Server Error: Unknown for url: https://web-api.tp.entsoe.eu/api?documentType=A65&processType=A01&outBiddingZone_Domain=10YDK-1--------W&securityToken=6a20f3fc-7226-4f1b-8715-968f741b036c&periodStart=202610191700&periodEnd=202611191700,{},open
-2026-12-24T00:42:30+00:00,2026-12-23,DK2,load,data_or_features,context has 74 missing actual hours; maximum automatic imputation is 48,{},open
-2026-12-24T00:42:52+00:00,2026-12-23,PT,solar,data_or_features,Incomplete ENTSO-E TSO forecast horizon for PT solar: 0/30 hourly rows.,{},open
-2026-12-24T00:43:07+00:00,2026-12-23,PT,wind_onshore,data_or_features,Incomplete ENTSO-E TSO forecast horizon for PT wind_onshore: 0/30 hourly rows.,{},open
-2026-12-24T00:43:29+00:00,2026-12-23,PT,wind_offshore,data_or_features,Incomplete ENTSO-E TSO forecast horizon for PT wind_offshore: 0/30 hourly rows.,{},open
+2026-12-24T00:45:19+00:00,2026-12-23,DK1,load,data_or_features,599 Server Error: Unknown for url: https://web-api.tp.entsoe.eu/api?documentType=A65&processType=A01&outBiddingZone_Domain=10YDK-1--------W&securityToken=6a20f3fc-7226-4f1b-8715-968f741b036c&periodStart=202610191700&periodEnd=202611191700,{},open
+2026-12-24T00:46:13+00:00,2026-12-23,DK2,load,data_or_features,599 Server Error: Unknown for url: https://web-api.tp.entsoe.eu/api?documentType=A65&processType=A16&outBiddingZone_Domain=10YDK-2--------M&out_Domain=10YDK-2--------M&securityToken=6a20f3fc-7226-4f1b-8715-968f741b036c&periodStart=202611191700&periodEnd=202612191700,{},open
+2026-12-24T00:46:37+00:00,2026-12-23,PT,solar,data_or_features,Incomplete ENTSO-E TSO forecast horizon for PT solar: 0/30 hourly rows.,{},open
+2026-12-24T00:46:54+00:00,2026-12-23,PT,wind_onshore,data_or_features,Incomplete ENTSO-E TSO forecast horizon for PT wind_onshore: 0/30 hourly rows.,{},open
+2026-12-24T00:47:17+00:00,2026-12-23,PT,wind_offshore,data_or_features,Incomplete ENTSO-E TSO forecast horizon for PT wind_offshore: 0/30 hourly rows.,{},open
