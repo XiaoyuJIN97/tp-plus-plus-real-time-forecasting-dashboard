@@ -1146,5 +1146,5 @@ logged_at,run_date,zone,target,stage,message,context,status
 2026-12-24T00:53:07+00:00,2026-12-23,PT,solar,data_or_features,Incomplete ENTSO-E TSO forecast horizon for PT solar: 0/30 hourly rows.,{},open
 2026-12-24T00:53:27+00:00,2026-12-23,PT,wind_onshore,data_or_features,Incomplete ENTSO-E TSO forecast horizon for PT wind_onshore: 0/30 hourly rows.,{},open
 2026-12-24T00:53:48+00:00,2026-12-23,PT,wind_offshore,data_or_features,Incomplete ENTSO-E TSO forecast horizon for PT wind_offshore: 0/30 hourly rows.,{},open
-2026-12-24T23:57:44+00:00,2026-12-24,DK1,load,data_or_features,context has 68 missing actual hours; maximum automatic imputation is 48,{},open
-2026-12-24T23:59:45+00:00,2026-12-24,DK2,load,data_or_features,context has 67 missing actual hours; maximum automatic imputation is 48,{},open
+2026-12-25T00:35:04+00:00,2026-12-24,DK1,load,data_or_features,context has 62 missing actual hours; maximum automatic imputation is 48,{},open
+2026-12-25T00:38:37+00:00,2026-12-24,DK2,load,data_or_features,context has 61 missing actual hours; maximum automatic imputation is 48,{},open
