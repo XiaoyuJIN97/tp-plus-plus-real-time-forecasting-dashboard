@@ -1156,5 +1156,5 @@ logged_at,run_date,zone,target,stage,message,context,status
 2026-12-28T00:20:10+00:00,2026-12-27,DK2,load,data_or_features,599 Server Error: Unknown for url: https://web-api.tp.entsoe.eu/api?documentType=A65&processType=A16&outBiddingZone_Domain=10YDK-2--------M&out_Domain=10YDK-2--------M&securityToken=6a20f3fc-7226-4f1b-8715-968f741b036c&periodStart=202612231700&periodEnd=202612271700,{},open
 2026-12-29T03:20:34+00:00,2026-12-28,DK1,load,data_or_features,context has 64 missing actual hours; maximum automatic imputation is 48,{},open
 2026-12-29T03:22:44+00:00,2026-12-28,DK2,load,data_or_features,context has 63 missing actual hours; maximum automatic imputation is 48,{},open
-2026-12-30T01:29:50+00:00,2026-12-29,DK1,load,data_or_features,context has 64 missing actual hours; maximum automatic imputation is 48,{},open
-2026-12-30T01:31:02+00:00,2026-12-29,DK2,load,data_or_features,context has 63 missing actual hours; maximum automatic imputation is 48,{},open
+2026-12-30T01:32:24+00:00,2026-12-29,DK1,load,data_or_features,context has 64 missing actual hours; maximum automatic imputation is 48,{},open
+2026-12-30T01:33:31+00:00,2026-12-29,DK2,load,data_or_features,context has 63 missing actual hours; maximum automatic imputation is 48,{},open
