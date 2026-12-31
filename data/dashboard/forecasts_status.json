@@ -1,11 +1,11 @@
 {
-  "incomplete_horizon_groups": 124,
+  "incomplete_horizon_groups": 104,
   "forecast_window": "next_day_midnight_v1",
-  "generated_at_utc": "2026-12-31T21:24:58.247599+00:00",
+  "generated_at_utc": "2026-12-31T22:45:19.119203+00:00",
   "retention_days": 90,
-  "first_run_date": "2026-10-02",
-  "latest_run_date": "2026-12-30",
-  "rows": 505406,
+  "first_run_date": "2026-10-03",
+  "latest_run_date": "2026-12-31",
+  "rows": 503726,
   "zones": 8,
   "targets": 4,
   "models": 9
