@@ -1163,8 +1163,8 @@ logged_at,run_date,zone,target,stage,message,context,status
 2026-12-31T01:38:13+00:00,2026-12-30,DE,wind_offshore,data_or_features,context has 71 missing actual hours; maximum automatic imputation is 48,{},open
 2026-12-31T01:39:31+00:00,2026-12-30,DK1,load,data_or_features,context has 67 missing actual hours; maximum automatic imputation is 48,{},open
 2026-12-31T01:40:53+00:00,2026-12-30,DK2,load,data_or_features,context has 66 missing actual hours; maximum automatic imputation is 48,{},open
-2026-12-31T22:52:24+00:00,2026-12-31,DE,solar,data_or_features,context has 95 missing actual hours; maximum automatic imputation is 48,{},open
-2026-12-31T22:53:52+00:00,2026-12-31,DE,wind_onshore,data_or_features,context has 95 missing actual hours; maximum automatic imputation is 48,{},open
-2026-12-31T22:55:36+00:00,2026-12-31,DE,wind_offshore,data_or_features,context has 95 missing actual hours; maximum automatic imputation is 48,{},open
-2026-12-31T22:56:46+00:00,2026-12-31,DK1,load,data_or_features,context has 69 missing actual hours; maximum automatic imputation is 48,{},open
-2026-12-31T22:58:15+00:00,2026-12-31,DK2,load,data_or_features,context has 68 missing actual hours; maximum automatic imputation is 48,{},open
+2026-12-31T22:59:48+00:00,2026-12-31,DE,solar,data_or_features,context has 95 missing actual hours; maximum automatic imputation is 48,{},open
+2026-12-31T23:02:15+00:00,2026-12-31,DE,wind_onshore,data_or_features,527 Server Error: Unknown for url: https://web-api.tp.entsoe.eu/api?documentType=A75&processType=A16&in_Domain=10Y1001A1001A83F&psrType=B19&securityToken=6a20f3fc-7226-4f1b-8715-968f741b036c&periodStart=202611271700&periodEnd=202612271700,{},open
+2026-12-31T23:04:42+00:00,2026-12-31,DE,wind_offshore,data_or_features,context has 95 missing actual hours; maximum automatic imputation is 48,{},open
+2026-12-31T23:06:45+00:00,2026-12-31,DK1,load,data_or_features,context has 69 missing actual hours; maximum automatic imputation is 48,{},open
+2026-12-31T23:08:23+00:00,2026-12-31,DK2,load,data_or_features,context has 68 missing actual hours; maximum automatic imputation is 48,{},open
