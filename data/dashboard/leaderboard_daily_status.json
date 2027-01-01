@@ -1,9 +1,9 @@
 {
   "forecast_window": "next_day_midnight_v1",
-  "snapshot_date": "2027-01-01",
-  "generated_at_utc": "2027-01-01T17:49:13.066292+00:00",
-  "first_run_date": "2026-10-03",
-  "latest_run_date": "2026-12-31",
-  "actuals_through_utc": "2027-01-01T15:00:00+00:00",
-  "actual_rows": 448438
+  "snapshot_date": "2027-01-02",
+  "generated_at_utc": "2027-01-01T23:08:51.366490+00:00",
+  "first_run_date": "2026-10-04",
+  "latest_run_date": "2027-01-01",
+  "actuals_through_utc": "2027-01-01T21:00:00+00:00",
+  "actual_rows": 442862
 }
