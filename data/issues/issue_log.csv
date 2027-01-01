@@ -1163,8 +1163,8 @@ logged_at,run_date,zone,target,stage,message,context,status
 2026-12-31T01:38:13+00:00,2026-12-30,DE,wind_offshore,data_or_features,context has 71 missing actual hours; maximum automatic imputation is 48,{},open
 2026-12-31T01:39:31+00:00,2026-12-30,DK1,load,data_or_features,context has 67 missing actual hours; maximum automatic imputation is 48,{},open
 2026-12-31T01:40:53+00:00,2026-12-30,DK2,load,data_or_features,context has 66 missing actual hours; maximum automatic imputation is 48,{},open
-2027-01-01T00:56:22+00:00,2026-12-31,DE,solar,data_or_features,context has 95 missing actual hours; maximum automatic imputation is 48,{},open
-2027-01-01T00:57:17+00:00,2026-12-31,DE,wind_onshore,data_or_features,context has 95 missing actual hours; maximum automatic imputation is 48,{},open
-2027-01-01T00:58:21+00:00,2026-12-31,DE,wind_offshore,data_or_features,context has 95 missing actual hours; maximum automatic imputation is 48,{},open
-2027-01-01T00:58:54+00:00,2026-12-31,DK1,load,data_or_features,context has 63 missing actual hours; maximum automatic imputation is 48,{},open
-2027-01-01T00:59:38+00:00,2026-12-31,DK2,load,data_or_features,context has 62 missing actual hours; maximum automatic imputation is 48,{},open
+2027-01-01T01:01:35+00:00,2026-12-31,DE,solar,data_or_features,context has 95 missing actual hours; maximum automatic imputation is 48,{},open
+2027-01-01T01:04:05+00:00,2026-12-31,DE,wind_onshore,data_or_features,context has 95 missing actual hours; maximum automatic imputation is 48,{},open
+2027-01-01T01:05:34+00:00,2026-12-31,DE,wind_offshore,data_or_features,context has 95 missing actual hours; maximum automatic imputation is 48,{},open
+2027-01-01T01:06:55+00:00,2026-12-31,DK1,load,data_or_features,context has 63 missing actual hours; maximum automatic imputation is 48,{},open
+2027-01-01T01:08:27+00:00,2026-12-31,DK2,load,data_or_features,context has 62 missing actual hours; maximum automatic imputation is 48,{},open
