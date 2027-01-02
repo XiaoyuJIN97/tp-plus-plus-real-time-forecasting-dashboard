@@ -1168,14 +1168,14 @@ logged_at,run_date,zone,target,stage,message,context,status
 2027-01-01T01:49:35+00:00,2026-12-31,DE,wind_offshore,data_or_features,context has 95 missing actual hours; maximum automatic imputation is 48,{},open
 2027-01-01T01:50:40+00:00,2026-12-31,DK1,load,data_or_features,context has 63 missing actual hours; maximum automatic imputation is 48,{},open
 2027-01-01T01:51:56+00:00,2026-12-31,DK2,load,data_or_features,context has 62 missing actual hours; maximum automatic imputation is 48,{},open
-2027-01-02T00:04:26+00:00,2027-01-01,DE,solar,data_or_features,context has 119 missing actual hours; maximum automatic imputation is 48,{},open
-2027-01-02T00:05:54+00:00,2027-01-01,DE,wind_onshore,data_or_features,context has 119 missing actual hours; maximum automatic imputation is 48,{},open
-2027-01-02T00:07:33+00:00,2027-01-01,DE,wind_offshore,data_or_features,context has 119 missing actual hours; maximum automatic imputation is 48,{},open
-2027-01-02T00:08:56+00:00,2027-01-01,DK1,load,data_or_features,context has 82 missing actual hours; maximum automatic imputation is 48,{},open
-2027-01-02T00:09:01+00:00,2027-01-01,DK1,solar,data_or_features,Incomplete ENTSO-E TSO forecast horizon for DK1 solar: 0/30 hourly rows.,{},open
-2027-01-02T00:09:18+00:00,2027-01-01,DK1,wind_onshore,data_or_features,Incomplete ENTSO-E TSO forecast horizon for DK1 wind_onshore: 0/30 hourly rows.,{},open
-2027-01-02T00:09:35+00:00,2027-01-01,DK1,wind_offshore,data_or_features,Incomplete ENTSO-E TSO forecast horizon for DK1 wind_offshore: 0/30 hourly rows.,{},open
-2027-01-02T00:10:40+00:00,2027-01-01,DK2,load,data_or_features,context has 80 missing actual hours; maximum automatic imputation is 48,{},open
-2027-01-02T00:10:56+00:00,2027-01-01,DK2,solar,data_or_features,Incomplete ENTSO-E TSO forecast horizon for DK2 solar: 0/30 hourly rows.,{},open
-2027-01-02T00:11:12+00:00,2027-01-01,DK2,wind_onshore,data_or_features,Incomplete ENTSO-E TSO forecast horizon for DK2 wind_onshore: 0/30 hourly rows.,{},open
-2027-01-02T00:11:30+00:00,2027-01-01,DK2,wind_offshore,data_or_features,Incomplete ENTSO-E TSO forecast horizon for DK2 wind_offshore: 0/30 hourly rows.,{},open
+2027-01-02T00:13:04+00:00,2027-01-01,DE,solar,data_or_features,context has 119 missing actual hours; maximum automatic imputation is 48,{},open
+2027-01-02T00:14:29+00:00,2027-01-01,DE,wind_onshore,data_or_features,context has 119 missing actual hours; maximum automatic imputation is 48,{},open
+2027-01-02T00:15:30+00:00,2027-01-01,DE,wind_offshore,data_or_features,599 Server Error: Unknown for url: https://web-api.tp.entsoe.eu/api?documentType=A69&processType=A01&in_Domain=10Y1001A1001A83F&psrType=B18&securityToken=6a20f3fc-7226-4f1b-8715-968f741b036c&periodStart=202610281700&periodEnd=202611281700,{},open
+2027-01-02T00:16:55+00:00,2027-01-01,DK1,load,data_or_features,context has 81 missing actual hours; maximum automatic imputation is 48,{},open
+2027-01-02T00:17:08+00:00,2027-01-01,DK1,solar,data_or_features,Incomplete ENTSO-E TSO forecast horizon for DK1 solar: 0/30 hourly rows.,{},open
+2027-01-02T00:17:25+00:00,2027-01-01,DK1,wind_onshore,data_or_features,Incomplete ENTSO-E TSO forecast horizon for DK1 wind_onshore: 0/30 hourly rows.,{},open
+2027-01-02T00:17:40+00:00,2027-01-01,DK1,wind_offshore,data_or_features,Incomplete ENTSO-E TSO forecast horizon for DK1 wind_offshore: 0/30 hourly rows.,{},open
+2027-01-02T00:18:56+00:00,2027-01-01,DK2,load,data_or_features,context has 80 missing actual hours; maximum automatic imputation is 48,{},open
+2027-01-02T00:19:00+00:00,2027-01-01,DK2,solar,data_or_features,Incomplete ENTSO-E TSO forecast horizon for DK2 solar: 0/30 hourly rows.,{},open
+2027-01-02T00:19:06+00:00,2027-01-01,DK2,wind_onshore,data_or_features,Incomplete ENTSO-E TSO forecast horizon for DK2 wind_onshore: 0/30 hourly rows.,{},open
+2027-01-02T00:19:19+00:00,2027-01-01,DK2,wind_offshore,data_or_features,Incomplete ENTSO-E TSO forecast horizon for DK2 wind_offshore: 0/30 hourly rows.,{},open
